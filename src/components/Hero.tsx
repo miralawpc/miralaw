@@ -10,7 +10,7 @@ const Hero = () => {
   };
 
   return (
-    <section id="top" className="min-h-screen bg-background pt-32 md:pt-40 pb-16 md:pb-24">
+    <section id="top" className="min-h-screen bg-background pt-40 sm:pt-44 md:pt-48 lg:pt-40 pb-16 md:pb-24">
       <div className="container-luxury px-4 md:px-8">
         <div className="grid lg:grid-cols-2 gap-12 lg:gap-16 items-center">
           {/* Left Content */}
