@@ -10,9 +10,9 @@ const Hero = () => {
   };
 
   return (
-    <section id="top" className="min-h-screen bg-background pt-40 sm:pt-44 md:pt-48 lg:pt-40 pb-16 md:pb-24">
-      <div className="container-luxury px-4 md:px-8">
-        <div className="grid lg:grid-cols-2 gap-12 lg:gap-16 items-center">
+    <section id="top" className="min-h-screen bg-background pt-28 sm:pt-32 md:pt-36 pb-16 md:pb-24">
+      <div className="container-luxury px-4 md:px-8 pt-8 sm:pt-12 md:pt-16">
+        <div className="grid lg:grid-cols-2 gap-12 lg:gap-20 items-center">
           {/* Left Content */}
           <div className="space-y-6 md:space-y-8 animate-fade-in">
             {/* Badge */}
