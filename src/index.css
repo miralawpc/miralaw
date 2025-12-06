@@ -5,8 +5,8 @@
 @layer base {
   :root {
     /* Mira Law Design System - Luxury Criminal Defence */
-    --background: 204 33% 97%; /* #F4F8FB - Cream/Light Blue */
-    --foreground: 222 47% 11%; /* #0f172a - Midnight Navy */
+    --background: 0 0% 10%; /* Matte Black */
+    --foreground: 0 0% 95%; /* Light text for dark background */
 
     --card: 0 0% 100%; /* White */
     --card-foreground: 222 47% 11%;
