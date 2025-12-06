@@ -63,11 +63,11 @@ const Hero = () => {
                 <img alt="Mira Bhandari, Lead Counsel at Mira Law" className="w-full h-auto object-cover aspect-[4/5]" src="/lovable-uploads/aa84bd8f-0f27-4e5b-8a2a-300fb385a2da.jpg" />
                 
                 {/* Overlay Text */}
-                <div className="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-foreground/90 via-foreground/60 to-transparent p-6">
-                  <p className="text-card font-heading text-xl font-medium">
+                <div className="absolute bottom-0 left-0 right-0 bg-card p-6">
+                  <p className="text-foreground font-heading text-xl font-medium">
                     Mira Bhandari
                   </p>
-                  <p className="text-card/80 text-sm tracking-wide uppercase">
+                  <p className="text-muted-foreground text-sm tracking-wide uppercase">
                     Lead Counsel
                   </p>
                 </div>
