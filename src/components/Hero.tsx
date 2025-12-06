@@ -14,25 +14,30 @@ const Hero = () => {
       <div className="container-luxury px-4 md:px-8">
         <div className="grid lg:grid-cols-2 gap-12 lg:gap-16 items-center">
           {/* Left Content */}
-          <div className="space-y-8 animate-fade-in">
+          <div className="space-y-6 md:space-y-8 animate-fade-in">
             {/* Badge */}
-            <div className="inline-flex items-center gap-2 px-4 py-2 border-2 border-primary rounded-sm">
-              <Shield className="w-4 h-4 text-primary" />
-              <span className="text-sm font-medium text-primary tracking-wide uppercase">
+            <div className="inline-flex items-center gap-2 px-3 sm:px-4 py-2 border-2 border-primary rounded-sm">
+              <Shield className="w-4 h-4 text-primary flex-shrink-0" />
+              <span className="text-xs sm:text-sm font-medium text-primary tracking-wide uppercase whitespace-nowrap">
                 Defending Your Future
               </span>
             </div>
 
             {/* Headline */}
-            <h1 className="font-heading text-4xl sm:text-5xl lg:text-6xl xl:text-7xl font-semibold text-foreground leading-[1.1] tracking-tight">
+            <h1 className="font-heading text-3xl sm:text-4xl md:text-5xl lg:text-6xl xl:text-7xl font-semibold text-foreground leading-[1.1] tracking-tight">
               Elite Criminal Defence{' '}
               <span className="text-gold">in Toronto.</span>
             </h1>
 
             {/* Subhead */}
-            <p className="text-lg md:text-xl text-muted-foreground max-w-xl leading-relaxed">
-              Strong representation for high-stakes cases. When everything is on the line, you need an advocate who will fight relentlessly.
-            </p>
+            <div className="space-y-3">
+              <p className="text-base sm:text-lg md:text-xl text-muted-foreground max-w-xl leading-relaxed">
+                Strong representation for high-stakes cases. When everything is on the line, you need an advocate who will fight relentlessly.
+              </p>
+              <p className="text-lg sm:text-xl md:text-2xl font-heading font-semibold text-primary">
+                Serving all of Ontario.
+              </p>
+            </div>
 
             {/* Buttons */}
             <div className="flex flex-col sm:flex-row gap-4 pt-4">
