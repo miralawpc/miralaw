@@ -1,7 +1,10 @@
 import { useState } from 'react';
-import { Phone, Mail, MapPin, Send } from 'lucide-react';
+import { Phone, Mail, MapPin, Send, Loader2 } from 'lucide-react';
+import { useToast } from '@/hooks/use-toast';
 
 const ContactForm = () => {
+  const { toast } = useToast();
+  const [isSubmitting, setIsSubmitting] = useState(false);
   const [formData, setFormData] = useState({
     name: '',
     phone: '',
@@ -9,16 +12,46 @@ const ContactForm = () => {
     details: ''
   });
 
-  const handleSubmit = (e: React.FormEvent) => {
+  const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
-    
-    const { name, phone, email, details } = formData;
-    const subject = encodeURIComponent(`Consultation Request: ${name}`);
-    const body = encodeURIComponent(
-      `Name: ${name}\nPhone: ${phone}\nEmail: ${email}\n\nDetails:\n${details}`
-    );
-    
-    window.location.href = `mailto:mira@miralaw.ca?subject=${subject}&body=${body}`;
+    setIsSubmitting(true);
+
+    try {
+      const response = await fetch('https://api.web3forms.com/submit', {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json',
+        },
+        body: JSON.stringify({
+          access_key: 'a5d5f594-1638-4fba-b4b2-f131c2611d06',
+          subject: `Consultation Request: ${formData.name}`,
+          from_name: formData.name,
+          email: formData.email,
+          phone: formData.phone,
+          message: formData.details || 'No additional details provided.',
+        }),
+      });
+
+      const result = await response.json();
+
+      if (result.success) {
+        toast({
+          title: "Request Submitted!",
+          description: "Thank you for contacting us. We'll get back to you soon.",
+        });
+        setFormData({ name: '', phone: '', email: '', details: '' });
+      } else {
+        throw new Error('Submission failed');
+      }
+    } catch (error) {
+      toast({
+        title: "Something went wrong",
+        description: "Please try again or call us directly.",
+        variant: "destructive",
+      });
+    } finally {
+      setIsSubmitting(false);
+    }
   };
 
   const handleChange = (e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement>) => {
@@ -135,12 +168,13 @@ const ContactForm = () => {
               {/* Email */}
               <div>
                 <label htmlFor="email" className="block text-sm font-medium text-card/80 mb-2">
-                  Email Address
+                  Email Address *
                 </label>
                 <input
                   type="email"
                   id="email"
                   name="email"
+                  required
                   value={formData.email}
                   onChange={handleChange}
                   className="w-full px-4 py-3 bg-card/10 border border-card/20 rounded-sm text-card placeholder:text-card/40 focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary transition-colors"
@@ -167,10 +201,20 @@ const ContactForm = () => {
               {/* Submit */}
               <button
                 type="submit"
-                className="w-full flex items-center justify-center gap-2 px-8 py-4 bg-primary text-primary-foreground font-medium rounded-sm hover:bg-primary/90 transition-colors shadow-gold"
+                disabled={isSubmitting}
+                className="w-full flex items-center justify-center gap-2 px-8 py-4 bg-primary text-primary-foreground font-medium rounded-sm hover:bg-primary/90 transition-colors shadow-gold disabled:opacity-70 disabled:cursor-not-allowed"
               >
-                Submit Request
-                <Send className="w-4 h-4" />
+                {isSubmitting ? (
+                  <>
+                    Submitting...
+                    <Loader2 className="w-4 h-4 animate-spin" />
+                  </>
+                ) : (
+                  <>
+                    Submit Request
+                    <Send className="w-4 h-4" />
+                  </>
+                )}
               </button>
 
               <p className="text-xs text-card/50 text-center">
