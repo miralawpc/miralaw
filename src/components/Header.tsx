@@ -1,0 +1,135 @@
+import { useState, useEffect } from 'react';
+import { Menu, X, Scale, Phone, MapPin } from 'lucide-react';
+
+const Header = () => {
+  const [isScrolled, setIsScrolled] = useState(false);
+  const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
+
+  useEffect(() => {
+    const handleScroll = () => {
+      setIsScrolled(window.scrollY > 20);
+    };
+    window.addEventListener('scroll', handleScroll);
+    return () => window.removeEventListener('scroll', handleScroll);
+  }, []);
+
+  const scrollToSection = (id: string) => {
+    const element = document.getElementById(id);
+    if (element) {
+      element.scrollIntoView({ behavior: 'smooth' });
+    }
+    setIsMobileMenuOpen(false);
+  };
+
+  const navLinks = [
+    { label: 'Practice Areas', id: 'practice-areas' },
+    { label: 'About Firm', id: 'about-firm' },
+    { label: 'Our Approach', id: 'faq-section' },
+  ];
+
+  return (
+    <>
+      <header className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${isScrolled ? 'shadow-elegant' : ''}`}>
+        {/* Top Bar */}
+        <div className="bg-card border-b border-border">
+          <div className="container-luxury flex items-center justify-between py-2 px-4 md:px-8">
+            <div className="hidden md:flex items-center gap-2 text-sm text-muted-foreground">
+              <MapPin className="w-4 h-4 text-primary" />
+              <span>130 Queens Quay, Suite 922, Toronto, ON</span>
+            </div>
+            <div className="flex items-center gap-4 md:gap-6 ml-auto">
+              <a 
+                href="tel:437-973-4680" 
+                className="flex items-center gap-2 text-sm font-medium text-foreground hover:text-primary transition-colors"
+              >
+                <Phone className="w-4 h-4 text-primary" />
+                <span className="hidden sm:inline">437-973-4680</span>
+              </a>
+              <button
+                onClick={() => scrollToSection('contact-form')}
+                className="text-sm font-medium px-4 py-1.5 bg-primary text-primary-foreground rounded-sm hover:bg-primary/90 transition-colors"
+              >
+                Free Consultation
+              </button>
+            </div>
+          </div>
+        </div>
+
+        {/* Main Navigation */}
+        <div className={`glass-effect border-b border-border/50 transition-all duration-300 ${isScrolled ? 'py-3' : 'py-4'}`}>
+          <div className="container-luxury flex items-center justify-between px-4 md:px-8">
+            {/* Logo */}
+            <button 
+              onClick={() => scrollToSection('top')}
+              className="flex items-center gap-3 group"
+            >
+              <Scale className="w-8 h-8 text-primary transition-transform group-hover:scale-110" />
+              <span className="font-heading text-2xl font-semibold text-foreground tracking-tight">
+                Mira Law
+              </span>
+            </button>
+
+            {/* Desktop Navigation */}
+            <nav className="hidden md:flex items-center gap-8">
+              {navLinks.map((link) => (
+                <button
+                  key={link.id}
+                  onClick={() => scrollToSection(link.id)}
+                  className="text-sm font-medium text-foreground/80 hover:text-primary transition-colors relative group"
+                >
+                  {link.label}
+                  <span className="absolute -bottom-1 left-0 w-0 h-0.5 bg-primary transition-all duration-300 group-hover:w-full" />
+                </button>
+              ))}
+            </nav>
+
+            {/* CTA Button Desktop */}
+            <button
+              onClick={() => scrollToSection('contact-form')}
+              className="hidden md:block px-6 py-2.5 bg-foreground text-card font-medium text-sm rounded-sm hover:bg-foreground/90 transition-colors"
+            >
+              Get Help Now
+            </button>
+
+            {/* Mobile Menu Button */}
+            <button
+              onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
+              className="md:hidden p-2 text-foreground"
+              aria-label="Toggle menu"
+            >
+              {isMobileMenuOpen ? <X className="w-6 h-6" /> : <Menu className="w-6 h-6" />}
+            </button>
+          </div>
+        </div>
+      </header>
+
+      {/* Mobile Menu Overlay */}
+      <div 
+        className={`fixed inset-0 z-40 bg-card transition-all duration-300 md:hidden ${
+          isMobileMenuOpen ? 'opacity-100 visible' : 'opacity-0 invisible'
+        }`}
+      >
+        <div className="flex flex-col items-center justify-center h-full gap-8 pt-32">
+          {navLinks.map((link, index) => (
+            <button
+              key={link.id}
+              onClick={() => scrollToSection(link.id)}
+              className="text-2xl font-heading font-medium text-foreground hover:text-primary transition-colors"
+              style={{ animationDelay: `${index * 100}ms` }}
+            >
+              {link.label}
+            </button>
+          ))}
+          <button
+            onClick={() => scrollToSection('contact-form')}
+            className="mt-8 px-8 py-4 bg-primary text-primary-foreground font-medium text-lg rounded-sm"
+          >
+            Book Free Consultation
+          </button>
+        </div>
+      </div>
+    </>
+  );
+};
+
+export default Header;
