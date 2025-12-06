@@ -1,5 +1,6 @@
 import { useState, useEffect } from 'react';
-import { Menu, X, Scale, Phone, MapPin } from 'lucide-react';
+import { Menu, X, Phone, MapPin } from 'lucide-react';
+import miraLogo from '@/assets/mira-logo.png';
 
 const Header = () => {
   const [isScrolled, setIsScrolled] = useState(false);
@@ -61,12 +62,13 @@ const Header = () => {
             {/* Logo */}
             <button 
               onClick={() => scrollToSection('top')}
-              className="flex items-center gap-3 group"
+              className="flex items-center group"
             >
-              <Scale className="w-8 h-8 text-primary transition-transform group-hover:scale-110" />
-              <span className="font-heading text-2xl font-semibold text-foreground tracking-tight">
-                Mira Law
-              </span>
+              <img 
+                src={miraLogo} 
+                alt="Mira Law" 
+                className="h-12 md:h-14 w-auto transition-transform group-hover:scale-105"
+              />
             </button>
 
             {/* Desktop Navigation */}

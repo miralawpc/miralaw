@@ -1,4 +1,5 @@
-import { Scale, ArrowUp, Linkedin } from 'lucide-react';
+import { ArrowUp, Linkedin } from 'lucide-react';
+import miraLogo from '@/assets/mira-logo.png';
 
 const Footer = () => {
   const scrollToTop = () => {
@@ -11,12 +12,11 @@ const Footer = () => {
         <div className="flex flex-col md:flex-row items-center justify-between gap-8">
           {/* Logo & Copyright */}
           <div className="flex flex-col items-center md:items-start gap-4">
-            <div className="flex items-center gap-3">
-              <Scale className="w-6 h-6 text-primary" />
-              <span className="font-heading text-xl font-semibold">
-                Mira Law
-              </span>
-            </div>
+            <img 
+              src={miraLogo} 
+              alt="Mira Law" 
+              className="h-10 w-auto brightness-0 invert"
+            />
             <p className="text-sm text-card/60">
               © {new Date().getFullYear()} Mira Law. All rights reserved.
             </p>
