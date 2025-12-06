@@ -57,8 +57,8 @@ const Header = () => {
         </div>
 
         {/* Main Navigation */}
-        <div className={`glass-effect border-b border-border/50 transition-all duration-300 ${isScrolled ? 'py-3' : 'py-4'}`}>
-          <div className="container-luxury flex items-center justify-between px-4 md:px-8">
+        <div className="bg-background/95 backdrop-blur-md border-b border-border/50">
+          <div className="container-luxury flex items-center justify-between px-4 md:px-8 h-16 sm:h-20 md:h-24">
             {/* Logo */}
             <button 
               onClick={() => scrollToSection('top')}
@@ -67,7 +67,7 @@ const Header = () => {
               <img 
                 src={miraLogo} 
                 alt="Mira Law" 
-                className="h-20 sm:h-28 md:h-32 lg:h-36 w-auto transition-transform group-hover:scale-105"
+                className="h-12 sm:h-16 md:h-20 w-auto transition-transform group-hover:scale-105"
               />
             </button>
 
