@@ -67,7 +67,7 @@ const Header = () => {
               <img 
                 src={miraLogo} 
                 alt="Mira Law" 
-                className="h-12 sm:h-16 md:h-20 w-auto transition-transform group-hover:scale-105"
+                className="h-16 sm:h-20 md:h-28 w-auto transition-transform group-hover:scale-105"
               />
             </button>
 
