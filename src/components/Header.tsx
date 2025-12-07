@@ -1,10 +1,13 @@
 import { useState, useEffect } from 'react';
+import { useNavigate, useLocation } from 'react-router-dom';
 import { Menu, X, Phone, MapPin } from 'lucide-react';
 import miraLogo from '@/assets/mira-logo.png';
 
 const Header = () => {
   const [isScrolled, setIsScrolled] = useState(false);
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
+  const navigate = useNavigate();
+  const location = useLocation();
 
   useEffect(() => {
     const handleScroll = () => {
@@ -14,18 +17,41 @@ const Header = () => {
     return () => window.removeEventListener('scroll', handleScroll);
   }, []);
 
+  const handleNavClick = (id: string, isRoute: boolean) => {
+    setIsMobileMenuOpen(false);
+    
+    if (isRoute) {
+      navigate(id);
+    } else {
+      // If we're not on the homepage, navigate there first
+      if (location.pathname !== '/') {
+        navigate('/', { state: { scrollTo: id } });
+      } else {
+        const element = document.getElementById(id);
+        if (element) {
+          element.scrollIntoView({ behavior: 'smooth' });
+        }
+      }
+    }
+  };
+
   const scrollToSection = (id: string) => {
-    const element = document.getElementById(id);
-    if (element) {
-      element.scrollIntoView({ behavior: 'smooth' });
+    if (location.pathname !== '/') {
+      navigate('/', { state: { scrollTo: id } });
+    } else {
+      const element = document.getElementById(id);
+      if (element) {
+        element.scrollIntoView({ behavior: 'smooth' });
+      }
     }
     setIsMobileMenuOpen(false);
   };
 
   const navLinks = [
-    { label: 'Practice Areas', id: 'practice-areas' },
-    { label: 'About Our Firm', id: 'about-firm' },
-    { label: 'Our Approach', id: 'faq-section' },
+    { label: 'Practice Areas', id: 'practice-areas', isRoute: false },
+    { label: 'About Our Firm', id: 'about-firm', isRoute: false },
+    { label: 'Our Approach', id: 'faq-section', isRoute: false },
+    { label: 'Blog', id: '/blog', isRoute: true },
   ];
 
   return (
@@ -76,7 +102,7 @@ const Header = () => {
               {navLinks.map((link) => (
                 <button
                   key={link.id}
-                  onClick={() => scrollToSection(link.id)}
+                  onClick={() => handleNavClick(link.id, link.isRoute)}
                   className="text-sm font-medium text-[hsl(0_0%_90%)] hover:text-primary transition-colors relative group"
                 >
                   {link.label}
@@ -115,7 +141,7 @@ const Header = () => {
           {navLinks.map((link, index) => (
             <button
               key={link.id}
-              onClick={() => scrollToSection(link.id)}
+              onClick={() => handleNavClick(link.id, link.isRoute)}
               className="text-2xl font-heading font-medium text-foreground hover:text-primary transition-colors"
               style={{ animationDelay: `${index * 100}ms` }}
             >
