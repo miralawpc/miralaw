@@ -74,7 +74,7 @@ const Header = () => {
               </a>
               <button
                 onClick={() => scrollToSection('contact-form')}
-                className="text-sm font-medium px-4 py-1.5 bg-primary text-primary-foreground rounded-sm hover:bg-primary/90 transition-colors"
+                className="text-base font-bold px-5 py-2 bg-primary text-primary-foreground rounded-sm hover:bg-primary/90 transition-colors"
               >
                 Book a Free Consultation
               </button>
@@ -114,7 +114,7 @@ const Header = () => {
             {/* CTA Button Desktop */}
             <button
               onClick={() => scrollToSection('contact-form')}
-              className="hidden md:block px-6 py-2.5 bg-[hsl(0_0%_95%)] text-[hsl(30_5%_42%)] font-medium text-sm rounded-sm hover:bg-[hsl(0_0%_85%)] transition-colors"
+              className="hidden md:block px-7 py-3 bg-[hsl(0_0%_95%)] text-[hsl(30_5%_42%)] font-bold text-base rounded-sm hover:bg-[hsl(0_0%_85%)] transition-colors"
             >
               Get Help Now
             </button>
