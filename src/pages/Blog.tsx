@@ -16,34 +16,34 @@ export const blogPosts: BlogPost[] = [
   {
     slug: 'what-to-do-if-arrested',
     title: 'What To Do If You Are Arrested in Ontario',
-    excerpt: 'Being arrested can be a frightening experience. Understanding your rights and knowing the proper steps to take can make a significant difference in your case.',
+    excerpt: 'Your constitutional rights under the Canadian Charter, including Section 10(a) and 10(b) protections, and critical steps to take in the first hours after arrest.',
     date: '2024-12-01',
     category: 'Your Rights',
-    readTime: '5 min read'
+    readTime: '12 min read'
   },
   {
     slug: 'understanding-bail-process',
     title: 'Understanding the Bail Process in Canada',
-    excerpt: 'A comprehensive guide to how bail works in the Canadian criminal justice system, including what to expect at a bail hearing and how to prepare.',
+    excerpt: 'A comprehensive guide to Section 11(e) Charter protections, the three grounds for detention, reverse onus situations, and how to build a strong bail plan.',
     date: '2024-11-15',
     category: 'Legal Process',
-    readTime: '7 min read'
+    readTime: '14 min read'
   },
   {
     slug: 'impaired-driving-charges',
     title: 'Impaired Driving Charges: What You Need to Know',
-    excerpt: 'Impaired driving is one of the most commonly prosecuted criminal offences in Canada. Learn about the charges, penalties, and possible defences.',
+    excerpt: 'Detailed analysis of Criminal Code Sections 320.14-320.19, mandatory minimum sentences, Bill C-46 changes, and defence strategies for DUI charges.',
     date: '2024-11-01',
     category: 'DUI Defence',
-    readTime: '6 min read'
+    readTime: '15 min read'
   },
   {
     slug: 'criminal-record-employment',
     title: 'How a Criminal Record Affects Employment',
-    excerpt: 'A criminal record can have lasting impacts on your career. Understand how employers view criminal records and what options you have.',
+    excerpt: 'Types of background checks, vulnerable sector screenings, Ontario Human Rights Code protections, record suspensions, and strategies for protecting your career.',
     date: '2024-10-20',
     category: 'After Conviction',
-    readTime: '4 min read'
+    readTime: '13 min read'
   }
 ];
 
