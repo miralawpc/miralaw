@@ -41,7 +41,7 @@ const Hero = () => {
             {/* Buttons */}
             <div className="flex flex-col sm:flex-row gap-3 sm:gap-4 pt-2 sm:pt-4">
               <button onClick={() => scrollToSection('contact-form')} className="group inline-flex items-center justify-center gap-2 px-6 sm:px-8 py-3 sm:py-4 bg-primary text-primary-foreground text-sm sm:text-base font-medium rounded-sm hover:bg-primary/90 transition-all shadow-gold hover:shadow-lg">
-                Book Free Consultation
+                Book a Free Consultation
                 <ArrowRight className="w-4 h-4 transition-transform group-hover:translate-x-1" />
               </button>
               <button onClick={() => scrollToSection('practice-areas')} className="inline-flex items-center justify-center px-6 sm:px-8 py-3 sm:py-4 border-2 border-foreground text-foreground text-sm sm:text-base font-medium rounded-sm hover:bg-foreground hover:text-card transition-all">
