@@ -24,7 +24,7 @@ const Header = () => {
 
   const navLinks = [
     { label: 'Practice Areas', id: 'practice-areas' },
-    { label: 'About Firm', id: 'about-firm' },
+    { label: 'About Our Firm', id: 'about-firm' },
     { label: 'Our Approach', id: 'faq-section' },
   ];
 
