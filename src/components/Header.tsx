@@ -32,16 +32,16 @@ const Header = () => {
     <>
       <header className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${isScrolled ? 'shadow-elegant' : ''}`}>
         {/* Top Bar */}
-        <div className="bg-card border-b border-border">
+        <div className="bg-[hsl(0_0%_95%)] border-b border-[hsl(0_0%_85%)]">
           <div className="container-luxury flex items-center justify-between py-2 px-4 md:px-8">
-            <div className="hidden md:flex items-center gap-2 text-sm text-muted-foreground">
+            <div className="hidden md:flex items-center gap-2 text-sm text-[hsl(0_0%_40%)]">
               <MapPin className="w-4 h-4 text-primary" />
               <span>130 Queens Quay, Suite 922, Toronto, ON</span>
             </div>
             <div className="flex items-center gap-4 md:gap-6 ml-auto">
               <a 
                 href="tel:437-973-4680" 
-                className="flex items-center gap-2 text-sm font-medium text-foreground hover:text-primary transition-colors"
+                className="flex items-center gap-2 text-sm font-medium text-[hsl(0_0%_15%)] hover:text-primary transition-colors"
               >
                 <Phone className="w-4 h-4 text-primary" />
                 <span className="hidden sm:inline">437-973-4680</span>
@@ -57,7 +57,7 @@ const Header = () => {
         </div>
 
         {/* Main Navigation */}
-        <div className="bg-background/95 backdrop-blur-md border-b border-border/50">
+        <div className="bg-[hsl(0_0%_95%)] border-b border-[hsl(0_0%_85%)]">
           <div className="container-luxury flex items-center justify-between px-4 md:px-8 h-24 sm:h-32 md:h-40">
             {/* Logo */}
             <button 
@@ -77,7 +77,7 @@ const Header = () => {
                 <button
                   key={link.id}
                   onClick={() => scrollToSection(link.id)}
-                  className="text-sm font-medium text-foreground/80 hover:text-primary transition-colors relative group"
+                  className="text-sm font-medium text-[hsl(0_0%_25%)] hover:text-primary transition-colors relative group"
                 >
                   {link.label}
                   <span className="absolute -bottom-1 left-0 w-0 h-0.5 bg-primary transition-all duration-300 group-hover:w-full" />
@@ -88,7 +88,7 @@ const Header = () => {
             {/* CTA Button Desktop */}
             <button
               onClick={() => scrollToSection('contact-form')}
-              className="hidden md:block px-6 py-2.5 bg-foreground text-card font-medium text-sm rounded-sm hover:bg-foreground/90 transition-colors"
+              className="hidden md:block px-6 py-2.5 bg-[hsl(0_0%_15%)] text-white font-medium text-sm rounded-sm hover:bg-[hsl(0_0%_25%)] transition-colors"
             >
               Get Help Now
             </button>
@@ -96,7 +96,7 @@ const Header = () => {
             {/* Mobile Menu Button */}
             <button
               onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
-              className="md:hidden p-2 text-foreground"
+              className="md:hidden p-2 text-[hsl(0_0%_15%)]"
               aria-label="Toggle menu"
             >
               {isMobileMenuOpen ? <X className="w-6 h-6" /> : <Menu className="w-6 h-6" />}
