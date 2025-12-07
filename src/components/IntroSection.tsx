@@ -1,31 +1,23 @@
 import { Scale, Shield, Users, Award } from 'lucide-react';
-
 const IntroSection = () => {
-  const values = [
-    {
-      icon: Scale,
-      title: 'Integrity',
-      description: 'We uphold the highest ethical standards in every case we take on.'
-    },
-    {
-      icon: Shield,
-      title: 'Tenacity',
-      description: 'We fight relentlessly to protect your rights and secure the best outcome.'
-    },
-    {
-      icon: Users,
-      title: 'Client-Focused',
-      description: 'Your needs and concerns are at the centre of everything we do.'
-    },
-    {
-      icon: Award,
-      title: 'Excellence',
-      description: 'We bring exceptional skill and preparation to every matter.'
-    }
-  ];
-
-  return (
-    <section id="about-firm" className="section-padding bg-card">
+  const values = [{
+    icon: Scale,
+    title: 'Integrity',
+    description: 'We uphold the highest ethical standards in every case we take on.'
+  }, {
+    icon: Shield,
+    title: 'Tenacity',
+    description: 'We fight relentlessly to protect your rights and secure the best outcome.'
+  }, {
+    icon: Users,
+    title: 'Client-Focused',
+    description: 'Your needs and concerns are at the centre of everything we do.'
+  }, {
+    icon: Award,
+    title: 'Excellence',
+    description: 'We bring exceptional skill and preparation to every matter.'
+  }];
+  return <section id="about-firm" className="section-padding bg-card">
       <div className="container-luxury px-4 sm:px-6 md:px-8">
         {/* Header */}
         <div className="text-center max-w-4xl mx-auto mb-10 sm:mb-12 md:mb-16">
@@ -37,7 +29,9 @@ const IntroSection = () => {
             <span className="text-gold">Defend Your Rights.</span>
           </h2>
           
-          <div className="space-y-4 sm:space-y-6 text-base sm:text-lg text-muted-foreground leading-relaxed animate-fade-in" style={{ animationDelay: '200ms' }}>
+          <div className="space-y-4 sm:space-y-6 text-base sm:text-lg text-muted-foreground leading-relaxed animate-fade-in" style={{
+          animationDelay: '200ms'
+        }}>
             <p>
               Criminal allegations threaten more than just your liberty—they jeopardize your career, your family, and your standing in the community.
             </p>
@@ -105,18 +99,14 @@ const IntroSection = () => {
             A Boutique Practice, A Personal Approach
           </h3>
           <p className="text-sm sm:text-base text-muted-foreground leading-relaxed">
-            Mira Law is a boutique criminal defence firm founded on the principle that every accused person deserves exceptional representation. Our focused practice allows us to provide the attention and dedication that larger firms simply cannot match. We understand that behind every case is a person whose life hangs in the balance.
-          </p>
+        </p>
         </div>
 
         {/* Values */}
         <div className="grid grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6 md:gap-8">
-          {values.map((value, index) => (
-            <div 
-              key={value.title}
-              className="text-center p-4 sm:p-6 rounded-sm bg-background hover:shadow-card transition-all duration-300"
-              style={{ animationDelay: `${index * 100}ms` }}
-            >
+          {values.map((value, index) => <div key={value.title} className="text-center p-4 sm:p-6 rounded-sm bg-background hover:shadow-card transition-all duration-300" style={{
+          animationDelay: `${index * 100}ms`
+        }}>
               <div className="w-10 h-10 sm:w-14 sm:h-14 mx-auto mb-3 sm:mb-4 flex items-center justify-center bg-primary/10 rounded-sm">
                 <value.icon className="w-5 h-5 sm:w-7 sm:h-7 text-primary" />
               </div>
@@ -126,8 +116,7 @@ const IntroSection = () => {
               <p className="text-xs sm:text-sm text-muted-foreground">
                 {value.description}
               </p>
-            </div>
-          ))}
+            </div>)}
         </div>
 
         {/* Decorative Element */}
@@ -137,8 +126,6 @@ const IntroSection = () => {
           <div className="h-px w-16 bg-primary/50" />
         </div>
       </div>
-    </section>
-  );
+    </section>;
 };
-
 export default IntroSection;
