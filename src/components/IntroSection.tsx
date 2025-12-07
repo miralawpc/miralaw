@@ -17,7 +17,7 @@ const IntroSection = () => {
     title: 'Excellence',
     description: 'We bring exceptional skill and preparation to every matter.'
   }];
-  return <section id="about-firm" className="py-10 md:py-16 lg:py-20 px-4 md:px-8 bg-card">
+  return <section id="about-firm" className="py-8 md:py-12 lg:py-16 px-4 md:px-8 bg-card">
       <div className="container-luxury px-4 sm:px-6 md:px-8">
         {/* Header */}
         <div className="text-center max-w-4xl mx-auto mb-10 sm:mb-12 md:mb-16">
