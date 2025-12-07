@@ -70,7 +70,7 @@ const Header = () => {
                 className="flex items-center gap-1 sm:gap-2 text-xs sm:text-sm font-medium text-[hsl(0_0%_95%)] hover:text-primary transition-colors"
               >
                 <Phone className="w-3 h-3 sm:w-4 sm:h-4 text-primary" />
-                <span className="hidden sm:inline">437-973-4680</span>
+                <span>437-973-4680</span>
               </a>
               <button
                 onClick={() => scrollToSection('contact-form')}
