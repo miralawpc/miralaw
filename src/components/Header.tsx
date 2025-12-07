@@ -59,24 +59,25 @@ const Header = () => {
       <header className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${isScrolled ? 'shadow-elegant' : ''}`}>
         {/* Top Bar */}
         <div className="bg-[hsl(30_5%_42%)] border-b border-[hsl(30_5%_36%)]">
-          <div className="container-luxury flex items-center justify-between py-2 px-4 md:px-8">
-            <div className="hidden md:flex items-center gap-2 text-sm text-[hsl(0_0%_75%)]">
+          <div className="container-luxury flex items-center justify-between py-2 px-3 sm:px-4 md:px-8">
+            <div className="hidden lg:flex items-center gap-2 text-sm text-[hsl(0_0%_75%)]">
               <MapPin className="w-4 h-4 text-primary" />
               <span>130 Queens Quay, Suite 922, Toronto, ON</span>
             </div>
-            <div className="flex items-center gap-4 md:gap-6 ml-auto">
+            <div className="flex items-center gap-2 sm:gap-4 md:gap-6 ml-auto">
               <a 
                 href="tel:437-973-4680" 
-                className="flex items-center gap-2 text-sm font-medium text-[hsl(0_0%_95%)] hover:text-primary transition-colors"
+                className="flex items-center gap-1 sm:gap-2 text-xs sm:text-sm font-medium text-[hsl(0_0%_95%)] hover:text-primary transition-colors"
               >
-                <Phone className="w-4 h-4 text-primary" />
+                <Phone className="w-3 h-3 sm:w-4 sm:h-4 text-primary" />
                 <span className="hidden sm:inline">437-973-4680</span>
               </a>
               <button
                 onClick={() => scrollToSection('contact-form')}
-                className="text-lg font-bold px-8 py-3 bg-primary text-primary-foreground rounded-sm hover:bg-primary/90 transition-colors"
+                className="text-xs sm:text-sm lg:text-lg font-bold px-3 sm:px-5 lg:px-8 py-2 sm:py-3 bg-primary text-primary-foreground rounded-sm hover:bg-primary/90 transition-colors whitespace-nowrap"
               >
-                Book a Free Consultation
+                <span className="hidden sm:inline">Book a Free Consultation</span>
+                <span className="sm:hidden">Book Now</span>
               </button>
             </div>
           </div>
@@ -84,7 +85,7 @@ const Header = () => {
 
         {/* Main Navigation */}
         <div className="bg-[hsl(30_5%_42%)] border-b border-[hsl(30_5%_36%)]">
-          <div className="container-luxury flex items-center justify-between px-4 md:px-8 h-24 sm:h-32 md:h-40">
+          <div className="container-luxury flex items-center justify-between px-3 sm:px-4 md:px-8 h-20 sm:h-28 md:h-36 lg:h-40">
             {/* Logo */}
             <button 
               onClick={() => scrollToSection('top')}
@@ -93,7 +94,7 @@ const Header = () => {
               <img 
                 src={miraLogo} 
                 alt="Mira Law" 
-                className="h-40 sm:h-52 md:h-72 w-auto transition-transform group-hover:scale-105"
+                className="h-28 sm:h-40 md:h-56 lg:h-72 w-auto transition-transform group-hover:scale-105"
               />
             </button>
 
@@ -114,7 +115,7 @@ const Header = () => {
             {/* CTA Button Desktop */}
             <button
               onClick={() => scrollToSection('contact-form')}
-              className="hidden md:block px-10 py-4 bg-[hsl(0_0%_95%)] text-[hsl(30_5%_42%)] font-bold text-xl rounded-sm hover:bg-[hsl(0_0%_85%)] transition-colors"
+              className="hidden lg:block px-6 lg:px-10 py-3 lg:py-4 bg-[hsl(0_0%_95%)] text-[hsl(30_5%_42%)] font-bold text-base lg:text-xl rounded-sm hover:bg-[hsl(0_0%_85%)] transition-colors"
             >
               Get Help Now
             </button>

@@ -63,34 +63,34 @@ const ContactForm = () => {
 
   return (
     <section id="contact-form" className="section-padding bg-background">
-      <div className="container-luxury px-4 md:px-8">
-        <div className="grid lg:grid-cols-2 gap-12 lg:gap-16">
+      <div className="container-luxury px-4 sm:px-6 md:px-8">
+        <div className="grid lg:grid-cols-2 gap-8 sm:gap-10 lg:gap-16">
           {/* Left Side - Contact Info */}
-          <div className="space-y-8">
+          <div className="space-y-6 sm:space-y-8">
             <div>
-              <p className="text-sm font-medium text-primary tracking-widest uppercase mb-4">
+              <p className="text-xs sm:text-sm font-medium text-primary tracking-widest uppercase mb-3 sm:mb-4">
                 Get in Touch
               </p>
-              <h2 className="font-heading text-3xl sm:text-4xl lg:text-5xl font-semibold text-foreground mb-6">
+              <h2 className="font-heading text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-semibold text-foreground mb-4 sm:mb-6">
                 Secure Your Defence Strategy.
               </h2>
-              <p className="text-muted-foreground text-lg leading-relaxed">
+              <p className="text-sm sm:text-base md:text-lg text-muted-foreground leading-relaxed">
                 Every case is unique. Contact us for a confidential consultation to discuss your situation and explore your options.
               </p>
             </div>
 
-            <div className="space-y-6 pt-4">
+            <div className="space-y-4 sm:space-y-6 pt-2 sm:pt-4">
               {/* Phone */}
               <a 
                 href="tel:437-973-4680"
-                className="flex items-center gap-4 group"
+                className="flex items-center gap-3 sm:gap-4 group"
               >
-                <div className="w-12 h-12 flex items-center justify-center bg-primary/10 rounded-sm group-hover:bg-primary/20 transition-colors">
-                  <Phone className="w-5 h-5 text-primary" />
+                <div className="w-10 h-10 sm:w-12 sm:h-12 flex items-center justify-center bg-primary/10 rounded-sm group-hover:bg-primary/20 transition-colors">
+                  <Phone className="w-4 h-4 sm:w-5 sm:h-5 text-primary" />
                 </div>
                 <div>
-                  <p className="text-sm text-muted-foreground">Call Us</p>
-                  <p className="text-lg font-medium text-foreground group-hover:text-primary transition-colors">
+                  <p className="text-xs sm:text-sm text-muted-foreground">Call Us</p>
+                  <p className="text-base sm:text-lg font-medium text-foreground group-hover:text-primary transition-colors">
                     437-973-4680
                   </p>
                 </div>
@@ -99,27 +99,27 @@ const ContactForm = () => {
               {/* Email */}
               <a 
                 href="mailto:mira@miralaw.ca"
-                className="flex items-center gap-4 group"
+                className="flex items-center gap-3 sm:gap-4 group"
               >
-                <div className="w-12 h-12 flex items-center justify-center bg-primary/10 rounded-sm group-hover:bg-primary/20 transition-colors">
-                  <Mail className="w-5 h-5 text-primary" />
+                <div className="w-10 h-10 sm:w-12 sm:h-12 flex items-center justify-center bg-primary/10 rounded-sm group-hover:bg-primary/20 transition-colors">
+                  <Mail className="w-4 h-4 sm:w-5 sm:h-5 text-primary" />
                 </div>
                 <div>
-                  <p className="text-sm text-muted-foreground">Email</p>
-                  <p className="text-lg font-medium text-foreground group-hover:text-primary transition-colors">
+                  <p className="text-xs sm:text-sm text-muted-foreground">Email</p>
+                  <p className="text-base sm:text-lg font-medium text-foreground group-hover:text-primary transition-colors break-all sm:break-normal">
                     mira@miralaw.ca
                   </p>
                 </div>
               </a>
 
               {/* Address */}
-              <div className="flex items-center gap-4">
-                <div className="w-12 h-12 flex items-center justify-center bg-primary/10 rounded-sm">
-                  <MapPin className="w-5 h-5 text-primary" />
+              <div className="flex items-center gap-3 sm:gap-4">
+                <div className="w-10 h-10 sm:w-12 sm:h-12 flex items-center justify-center bg-primary/10 rounded-sm">
+                  <MapPin className="w-4 h-4 sm:w-5 sm:h-5 text-primary" />
                 </div>
                 <div>
-                  <p className="text-sm text-muted-foreground">Office</p>
-                  <p className="text-lg font-medium text-foreground">
+                  <p className="text-xs sm:text-sm text-muted-foreground">Office</p>
+                  <p className="text-base sm:text-lg font-medium text-foreground">
                     130 Queens Quay, Suite 922<br />
                     Toronto, ON M5A 4J9
                   </p>
@@ -129,8 +129,8 @@ const ContactForm = () => {
           </div>
 
           {/* Right Side - Form */}
-          <div className="bg-[hsl(30_5%_42%)] rounded-sm p-8 md:p-10 shadow-card border-2 border-primary">
-            <form onSubmit={handleSubmit} className="space-y-6">
+          <div className="bg-[hsl(30_5%_42%)] rounded-sm p-5 sm:p-6 md:p-8 lg:p-10 shadow-card border-2 border-primary">
+            <form onSubmit={handleSubmit} className="space-y-4 sm:space-y-6">
               {/* Name */}
               <div>
                 <label htmlFor="name" className="block text-sm font-medium text-white mb-2">

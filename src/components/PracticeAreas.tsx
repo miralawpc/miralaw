@@ -30,31 +30,31 @@ const PracticeAreas = () => {
 
   return (
     <section id="practice-areas" className="section-padding bg-background">
-      <div className="container-luxury px-4 md:px-8">
+      <div className="container-luxury px-4 sm:px-6 md:px-8">
         {/* Section Header */}
-        <div className="text-center mb-12 md:mb-16">
-          <p className="text-sm font-medium text-primary tracking-widest uppercase mb-4">
+        <div className="text-center mb-8 sm:mb-10 md:mb-16">
+          <p className="text-xs sm:text-sm font-medium text-primary tracking-widest uppercase mb-3 sm:mb-4">
             Areas of Practice
           </p>
-          <h2 className="font-heading text-3xl sm:text-4xl lg:text-5xl font-semibold text-foreground">
+          <h2 className="font-heading text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-semibold text-foreground">
             Criminal Defence Services
           </h2>
         </div>
 
         {/* Practice Areas Grid */}
-        <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+        <div className="grid grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-4 md:gap-6">
           {practiceAreas.map((area, index) => (
             <button
               key={area.title}
               onClick={scrollToContact}
-              className="group p-6 md:p-8 bg-card rounded-sm shadow-elegant hover:shadow-card-hover hover:-translate-y-1 transition-all duration-300 text-left border-2 border-transparent hover:border-primary"
+              className="group p-4 sm:p-6 md:p-8 bg-card rounded-sm shadow-elegant hover:shadow-card-hover hover:-translate-y-1 transition-all duration-300 text-left border-2 border-transparent hover:border-primary"
               style={{ animationDelay: `${index * 50}ms` }}
             >
-              <area.icon className="w-10 h-10 text-primary mb-4 transition-transform group-hover:scale-110" />
-              <h3 className="font-heading text-lg font-semibold text-foreground mb-2">
+              <area.icon className="w-7 h-7 sm:w-8 sm:h-8 md:w-10 md:h-10 text-primary mb-2 sm:mb-3 md:mb-4 transition-transform group-hover:scale-110" />
+              <h3 className="font-heading text-sm sm:text-base md:text-lg font-semibold text-foreground mb-1 sm:mb-2">
                 {area.title}
               </h3>
-              <p className="text-sm text-muted-foreground">
+              <p className="text-xs sm:text-sm text-muted-foreground hidden sm:block">
                 {area.description}
               </p>
             </button>
