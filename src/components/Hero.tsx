@@ -1,4 +1,4 @@
-import { Shield, ArrowRight } from 'lucide-react';
+import { Shield, ArrowRight, Clock } from 'lucide-react';
 import miraImage from '@/assets/mira-bhandari.png';
 const Hero = () => {
   const scrollToSection = (id: string) => {
@@ -35,6 +35,10 @@ const Hero = () => {
               </p>
               <p className="text-base sm:text-lg md:text-xl lg:text-2xl font-heading font-semibold text-primary">
                 Serving all of Ontario.
+              </p>
+              <p className="inline-flex items-center gap-2 text-sm sm:text-base md:text-lg font-bold text-foreground">
+                <Clock className="w-4 h-4 sm:w-5 sm:h-5 text-primary" />
+                24 Hour Availability
               </p>
             </div>
 
