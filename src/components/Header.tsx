@@ -76,7 +76,7 @@ const Header = () => {
                 onClick={() => scrollToSection('contact-form')}
                 className="text-sm font-medium px-4 py-1.5 bg-primary text-primary-foreground rounded-sm hover:bg-primary/90 transition-colors"
               >
-                Free Consultation
+                Book a Free Consultation
               </button>
             </div>
           </div>
