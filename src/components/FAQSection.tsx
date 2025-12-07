@@ -31,29 +31,29 @@ const faqs = [
 const FAQSection = () => {
   return (
     <section id="faq-section" className="section-padding bg-card">
-      <div className="container-luxury px-4 md:px-8 max-w-4xl">
+      <div className="container-luxury px-4 sm:px-6 md:px-8 max-w-4xl">
         {/* Section Header */}
-        <div className="text-center mb-12">
-          <p className="text-sm font-medium text-primary tracking-widest uppercase mb-4">
+        <div className="text-center mb-8 sm:mb-10 md:mb-12">
+          <p className="text-xs sm:text-sm font-medium text-primary tracking-widest uppercase mb-3 sm:mb-4">
             Our Approach
           </p>
-          <h2 className="font-heading text-3xl sm:text-4xl lg:text-5xl font-semibold text-foreground">
+          <h2 className="font-heading text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-semibold text-foreground">
             Legal Insights
           </h2>
         </div>
 
         {/* FAQ Accordion */}
-        <Accordion type="single" collapsible className="space-y-4">
+        <Accordion type="single" collapsible className="space-y-3 sm:space-y-4">
           {faqs.map((faq, index) => (
             <AccordionItem 
               key={index} 
               value={`item-${index}`}
-              className="bg-background border border-border rounded-sm px-6 data-[state=open]:border-primary transition-colors"
+              className="bg-background border border-border rounded-sm px-4 sm:px-6 data-[state=open]:border-primary transition-colors"
             >
-              <AccordionTrigger className="text-left font-heading text-lg font-medium text-foreground hover:text-primary py-6 hover:no-underline">
+              <AccordionTrigger className="text-left font-heading text-sm sm:text-base md:text-lg font-medium text-foreground hover:text-primary py-4 sm:py-6 hover:no-underline">
                 {faq.question}
               </AccordionTrigger>
-              <AccordionContent className="text-muted-foreground leading-relaxed pb-6">
+              <AccordionContent className="text-sm sm:text-base text-muted-foreground leading-relaxed pb-4 sm:pb-6">
                 {faq.answer}
               </AccordionContent>
             </AccordionItem>

@@ -26,18 +26,18 @@ const IntroSection = () => {
 
   return (
     <section id="about-firm" className="section-padding bg-card">
-      <div className="container-luxury px-4 md:px-8">
+      <div className="container-luxury px-4 sm:px-6 md:px-8">
         {/* Header */}
-        <div className="text-center max-w-4xl mx-auto mb-16">
-          <p className="text-sm font-medium text-primary tracking-widest uppercase mb-4">
+        <div className="text-center max-w-4xl mx-auto mb-10 sm:mb-12 md:mb-16">
+          <p className="text-xs sm:text-sm font-medium text-primary tracking-widest uppercase mb-3 sm:mb-4">
             About Our Firm
           </p>
-          <h2 className="font-heading text-3xl sm:text-4xl lg:text-5xl font-semibold text-foreground mb-8 animate-fade-in">
+          <h2 className="font-heading text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-semibold text-foreground mb-6 sm:mb-8 animate-fade-in">
             Protect Your Legacy.{' '}
             <span className="text-gold">Defend Your Rights.</span>
           </h2>
           
-          <div className="space-y-6 text-lg text-muted-foreground leading-relaxed animate-fade-in" style={{ animationDelay: '200ms' }}>
+          <div className="space-y-4 sm:space-y-6 text-base sm:text-lg text-muted-foreground leading-relaxed animate-fade-in" style={{ animationDelay: '200ms' }}>
             <p>
               Criminal allegations threaten more than just your liberty—they jeopardize your career, your family, and your standing in the community.
             </p>
@@ -48,12 +48,12 @@ const IntroSection = () => {
         </div>
 
         {/* Meet Mira */}
-        <div className="grid lg:grid-cols-2 gap-12 lg:gap-16 mb-20">
-          <div className="space-y-6">
-            <h3 className="font-heading text-2xl sm:text-3xl font-semibold text-foreground">
+        <div className="grid lg:grid-cols-2 gap-8 sm:gap-10 lg:gap-16 mb-12 sm:mb-16 md:mb-20">
+          <div className="space-y-4 sm:space-y-6">
+            <h3 className="font-heading text-xl sm:text-2xl md:text-3xl font-semibold text-foreground">
               Meet Mira Bhandari
             </h3>
-            <div className="space-y-4 text-muted-foreground leading-relaxed">
+            <div className="space-y-3 sm:space-y-4 text-sm sm:text-base text-muted-foreground leading-relaxed">
               <p>
                 From a young age, Mira Bhandari knew she wanted to be a criminal defence lawyer. The idea of standing up for individuals against the immense power of the state—ensuring that everyone receives a fair trial—has always been her calling.
               </p>
@@ -66,32 +66,32 @@ const IntroSection = () => {
             </div>
           </div>
           
-          <div className="space-y-6">
-            <h3 className="font-heading text-2xl sm:text-3xl font-semibold text-foreground">
+          <div className="space-y-4 sm:space-y-6">
+            <h3 className="font-heading text-xl sm:text-2xl md:text-3xl font-semibold text-foreground">
               Why Choose Mira Law?
             </h3>
-            <ul className="space-y-4">
-              <li className="flex items-start gap-3">
-                <div className="w-2 h-2 rounded-full bg-primary mt-2 flex-shrink-0" />
-                <p className="text-muted-foreground">
+            <ul className="space-y-3 sm:space-y-4">
+              <li className="flex items-start gap-2 sm:gap-3">
+                <div className="w-2 h-2 rounded-full bg-primary mt-1.5 sm:mt-2 flex-shrink-0" />
+                <p className="text-sm sm:text-base text-muted-foreground">
                   <span className="text-foreground font-medium">Direct Access</span> — You will always have direct communication with your lawyer, not a middleman.
                 </p>
               </li>
-              <li className="flex items-start gap-3">
-                <div className="w-2 h-2 rounded-full bg-primary mt-2 flex-shrink-0" />
-                <p className="text-muted-foreground">
+              <li className="flex items-start gap-2 sm:gap-3">
+                <div className="w-2 h-2 rounded-full bg-primary mt-1.5 sm:mt-2 flex-shrink-0" />
+                <p className="text-sm sm:text-base text-muted-foreground">
                   <span className="text-foreground font-medium">Strategic Defence</span> — Every case receives a tailored strategy designed for the best possible outcome.
                 </p>
               </li>
-              <li className="flex items-start gap-3">
-                <div className="w-2 h-2 rounded-full bg-primary mt-2 flex-shrink-0" />
-                <p className="text-muted-foreground">
+              <li className="flex items-start gap-2 sm:gap-3">
+                <div className="w-2 h-2 rounded-full bg-primary mt-1.5 sm:mt-2 flex-shrink-0" />
+                <p className="text-sm sm:text-base text-muted-foreground">
                   <span className="text-foreground font-medium">Transparent Process</span> — We keep you informed at every stage and explain your options clearly.
                 </p>
               </li>
-              <li className="flex items-start gap-3">
-                <div className="w-2 h-2 rounded-full bg-primary mt-2 flex-shrink-0" />
-                <p className="text-muted-foreground">
+              <li className="flex items-start gap-2 sm:gap-3">
+                <div className="w-2 h-2 rounded-full bg-primary mt-1.5 sm:mt-2 flex-shrink-0" />
+                <p className="text-sm sm:text-base text-muted-foreground">
                   <span className="text-foreground font-medium">Passionate Advocacy</span> — Criminal defence isn't just my profession—it's my lifelong passion.
                 </p>
               </li>
@@ -100,30 +100,30 @@ const IntroSection = () => {
         </div>
 
         {/* Firm Philosophy */}
-        <div className="text-center max-w-3xl mx-auto mb-20">
-          <h3 className="font-heading text-2xl sm:text-3xl font-semibold text-foreground mb-6">
+        <div className="text-center max-w-3xl mx-auto mb-12 sm:mb-16 md:mb-20">
+          <h3 className="font-heading text-xl sm:text-2xl md:text-3xl font-semibold text-foreground mb-4 sm:mb-6">
             A Boutique Practice, A Personal Approach
           </h3>
-          <p className="text-muted-foreground leading-relaxed">
+          <p className="text-sm sm:text-base text-muted-foreground leading-relaxed">
             Mira Law is a boutique criminal defence firm founded on the principle that every accused person deserves exceptional representation. Our focused practice allows us to provide the attention and dedication that larger firms simply cannot match. We understand that behind every case is a person whose life hangs in the balance.
           </p>
         </div>
 
         {/* Values */}
-        <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-8">
+        <div className="grid grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6 md:gap-8">
           {values.map((value, index) => (
             <div 
               key={value.title}
-              className="text-center p-6 rounded-sm bg-background hover:shadow-card transition-all duration-300"
+              className="text-center p-4 sm:p-6 rounded-sm bg-background hover:shadow-card transition-all duration-300"
               style={{ animationDelay: `${index * 100}ms` }}
             >
-              <div className="w-14 h-14 mx-auto mb-4 flex items-center justify-center bg-primary/10 rounded-sm">
-                <value.icon className="w-7 h-7 text-primary" />
+              <div className="w-10 h-10 sm:w-14 sm:h-14 mx-auto mb-3 sm:mb-4 flex items-center justify-center bg-primary/10 rounded-sm">
+                <value.icon className="w-5 h-5 sm:w-7 sm:h-7 text-primary" />
               </div>
-              <h4 className="font-heading text-lg font-semibold text-foreground mb-2">
+              <h4 className="font-heading text-sm sm:text-lg font-semibold text-foreground mb-1 sm:mb-2">
                 {value.title}
               </h4>
-              <p className="text-sm text-muted-foreground">
+              <p className="text-xs sm:text-sm text-muted-foreground">
                 {value.description}
               </p>
             </div>
