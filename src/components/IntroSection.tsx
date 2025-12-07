@@ -47,21 +47,21 @@ const IntroSection = () => {
           </div>
         </div>
 
-        {/* Firm Story */}
+        {/* Meet Mira */}
         <div className="grid lg:grid-cols-2 gap-12 lg:gap-16 mb-20">
           <div className="space-y-6">
             <h3 className="font-heading text-2xl sm:text-3xl font-semibold text-foreground">
-              A Boutique Practice Built on Results
+              Meet Mira Bhandari
             </h3>
             <div className="space-y-4 text-muted-foreground leading-relaxed">
               <p>
-                Mira Law is a boutique criminal defence firm founded on the principle that every accused person deserves exceptional representation, regardless of the charges they face.
+                For as long as I can remember, I knew I wanted to be a criminal defence lawyer. The idea of standing up for individuals against the immense power of the state—ensuring that everyone receives a fair trial—has always been my calling.
               </p>
               <p>
-                Led by Mira Bhandari, our firm combines rigorous legal expertise with a deeply personal approach. We understand that behind every case is a person whose life hangs in the balance.
+                I articled at one of Toronto's top criminal defence firms in the heart of downtown, where I was mentored by some of the most respected names in the field. After completing my articles, I continued as an associate, handling a wide range of criminal matters from bail hearings to complex trials.
               </p>
               <p>
-                Our focused practice allows us to provide the attention and dedication that larger firms simply cannot match. When you retain Mira Law, you work directly with experienced counsel—not junior associates or paralegals.
+                This experience gave me invaluable courtroom skills and a deep understanding of how to build winning defence strategies. Now, with Mira Law, I bring that same level of dedication and expertise to every client I represent.
               </p>
             </div>
           </div>
@@ -92,11 +92,21 @@ const IntroSection = () => {
               <li className="flex items-start gap-3">
                 <div className="w-2 h-2 rounded-full bg-primary mt-2 flex-shrink-0" />
                 <p className="text-muted-foreground">
-                  <span className="text-foreground font-medium">Proven Results</span> — Our track record speaks for itself in acquittals, withdrawals, and reduced charges.
+                  <span className="text-foreground font-medium">Passionate Advocacy</span> — Criminal defence isn't just my profession—it's my lifelong passion.
                 </p>
               </li>
             </ul>
           </div>
+        </div>
+
+        {/* Firm Philosophy */}
+        <div className="text-center max-w-3xl mx-auto mb-20">
+          <h3 className="font-heading text-2xl sm:text-3xl font-semibold text-foreground mb-6">
+            A Boutique Practice, A Personal Approach
+          </h3>
+          <p className="text-muted-foreground leading-relaxed">
+            Mira Law is a boutique criminal defence firm founded on the principle that every accused person deserves exceptional representation. Our focused practice allows us to provide the attention and dedication that larger firms simply cannot match. We understand that behind every case is a person whose life hangs in the balance.
+          </p>
         </div>
 
         {/* Values */}
