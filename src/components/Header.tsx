@@ -98,12 +98,12 @@ const Header = () => {
             </button>
 
             {/* Desktop Navigation */}
-            <nav className="hidden md:flex items-center gap-10">
+            <nav className="hidden md:flex items-center gap-4 lg:gap-8 xl:gap-10">
               {navLinks.map((link) => (
                 <button
                   key={link.id}
                   onClick={() => handleNavClick(link.id, link.isRoute)}
-                  className="text-xl font-bold text-[hsl(0_0%_90%)] hover:text-primary transition-colors relative group"
+                  className="text-sm lg:text-base xl:text-xl font-bold text-[hsl(0_0%_90%)] hover:text-primary transition-colors relative group"
                 >
                   {link.label}
                   <span className="absolute -bottom-1 left-0 w-0 h-0.5 bg-primary transition-all duration-300 group-hover:w-full" />
