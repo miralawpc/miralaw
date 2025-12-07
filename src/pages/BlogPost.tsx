@@ -381,7 +381,7 @@ const BlogPost = () => {
                 to="/#contact-form"
                 className="inline-block px-8 py-3 bg-primary text-white font-medium rounded-sm hover:bg-primary/90 transition-colors"
               >
-                Book Free Consultation
+                Book a Free Consultation
               </Link>
             </div>
           </div>

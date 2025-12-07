@@ -153,7 +153,7 @@ const Header = () => {
             onClick={() => scrollToSection('contact-form')}
             className="mt-8 px-8 py-4 bg-primary text-primary-foreground font-medium text-lg rounded-sm"
           >
-            Book Free Consultation
+            Book a Free Consultation
           </button>
         </div>
       </div>
