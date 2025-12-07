@@ -129,7 +129,7 @@ const ContactForm = () => {
           </div>
 
           {/* Right Side - Form */}
-          <div className="bg-primary rounded-sm p-8 md:p-10 shadow-card border-2 border-primary">
+          <div className="bg-[hsl(30_5%_42%)] rounded-sm p-8 md:p-10 shadow-card border-2 border-primary">
             <form onSubmit={handleSubmit} className="space-y-6">
               {/* Name */}
               <div>
@@ -143,7 +143,7 @@ const ContactForm = () => {
                   required
                   value={formData.name}
                   onChange={handleChange}
-                  className="w-full px-4 py-3 bg-white/20 border border-white/30 rounded-sm text-white placeholder:text-white/60 focus:outline-none focus:border-white focus:ring-1 focus:ring-white transition-colors"
+                  className="w-full px-4 py-3 bg-white/10 border border-white/20 rounded-sm text-white placeholder:text-white/50 focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary transition-colors"
                   placeholder="Your name"
                 />
               </div>
@@ -160,7 +160,7 @@ const ContactForm = () => {
                   required
                   value={formData.phone}
                   onChange={handleChange}
-                  className="w-full px-4 py-3 bg-white/20 border border-white/30 rounded-sm text-white placeholder:text-white/60 focus:outline-none focus:border-white focus:ring-1 focus:ring-white transition-colors"
+                  className="w-full px-4 py-3 bg-white/10 border border-white/20 rounded-sm text-white placeholder:text-white/50 focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary transition-colors"
                   placeholder="Your phone number"
                 />
               </div>
@@ -177,7 +177,7 @@ const ContactForm = () => {
                   required
                   value={formData.email}
                   onChange={handleChange}
-                  className="w-full px-4 py-3 bg-white/20 border border-white/30 rounded-sm text-white placeholder:text-white/60 focus:outline-none focus:border-white focus:ring-1 focus:ring-white transition-colors"
+                  className="w-full px-4 py-3 bg-white/10 border border-white/20 rounded-sm text-white placeholder:text-white/50 focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary transition-colors"
                   placeholder="Your email"
                 />
               </div>
@@ -193,7 +193,7 @@ const ContactForm = () => {
                   rows={4}
                   value={formData.details}
                   onChange={handleChange}
-                  className="w-full px-4 py-3 bg-white/20 border border-white/30 rounded-sm text-white placeholder:text-white/60 focus:outline-none focus:border-white focus:ring-1 focus:ring-white transition-colors resize-none"
+                  className="w-full px-4 py-3 bg-white/10 border border-white/20 rounded-sm text-white placeholder:text-white/50 focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary transition-colors resize-none"
                   placeholder="Briefly describe your situation (optional)"
                 />
               </div>
@@ -202,7 +202,7 @@ const ContactForm = () => {
               <button
                 type="submit"
                 disabled={isSubmitting}
-                className="w-full flex items-center justify-center gap-2 px-8 py-4 bg-white text-primary font-medium rounded-sm hover:bg-white/90 transition-colors shadow-lg disabled:opacity-70 disabled:cursor-not-allowed"
+                className="w-full flex items-center justify-center gap-2 px-8 py-4 bg-primary text-white font-medium rounded-sm hover:bg-primary/90 transition-colors shadow-gold disabled:opacity-70 disabled:cursor-not-allowed"
               >
                 {isSubmitting ? (
                   <>
