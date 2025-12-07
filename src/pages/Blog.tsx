@@ -88,7 +88,7 @@ const Blog = () => {
                     </span>
                   </div>
                   
-                  <h2 className="font-heading text-xl sm:text-2xl font-semibold text-foreground mb-3 group-hover:text-primary transition-colors">
+                  <h2 className="font-heading text-xl sm:text-2xl font-bold text-foreground mb-3 group-hover:text-primary transition-colors">
                     <Link to={`/blog/${post.slug}`}>
                       {post.title}
                     </Link>
