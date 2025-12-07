@@ -13,7 +13,7 @@ const Hero = () => {
       <div className="container-luxury px-4 sm:px-6 md:px-8 pt-6 sm:pt-10 md:pt-16">
         <div className="grid lg:grid-cols-2 gap-8 sm:gap-10 lg:gap-20 items-center">
           {/* Left Content */}
-          <div className="space-y-5 sm:space-y-6 md:space-y-8 animate-fade-in order-2 lg:order-1">
+          <div className="space-y-5 sm:space-y-6 md:space-y-8 animate-fade-in">
             {/* Badge */}
             <div className="inline-flex items-center gap-2 px-3 sm:px-4 py-2 border-2 border-primary rounded-sm">
               <Shield className="w-4 h-4 text-primary flex-shrink-0" />
@@ -55,7 +55,7 @@ const Hero = () => {
           </div>
 
           {/* Right Content - Image */}
-          <div className="relative animate-fade-in-right order-1 lg:order-2" style={{
+          <div className="relative animate-fade-in-right" style={{
           animationDelay: '200ms'
         }}>
             <div className="relative max-w-sm mx-auto lg:max-w-none">
