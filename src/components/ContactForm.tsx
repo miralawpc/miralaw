@@ -129,11 +129,11 @@ const ContactForm = () => {
           </div>
 
           {/* Right Side - Form */}
-          <div className="bg-navy rounded-sm p-8 md:p-10 shadow-card">
+          <div className="bg-primary rounded-sm p-8 md:p-10 shadow-card border-2 border-primary">
             <form onSubmit={handleSubmit} className="space-y-6">
               {/* Name */}
               <div>
-                <label htmlFor="name" className="block text-sm font-medium text-card/80 mb-2">
+                <label htmlFor="name" className="block text-sm font-medium text-white mb-2">
                   Full Name *
                 </label>
                 <input
@@ -143,14 +143,14 @@ const ContactForm = () => {
                   required
                   value={formData.name}
                   onChange={handleChange}
-                  className="w-full px-4 py-3 bg-card/10 border border-card/20 rounded-sm text-card placeholder:text-card/40 focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary transition-colors"
+                  className="w-full px-4 py-3 bg-white/20 border border-white/30 rounded-sm text-white placeholder:text-white/60 focus:outline-none focus:border-white focus:ring-1 focus:ring-white transition-colors"
                   placeholder="Your name"
                 />
               </div>
 
               {/* Phone */}
               <div>
-                <label htmlFor="phone" className="block text-sm font-medium text-card/80 mb-2">
+                <label htmlFor="phone" className="block text-sm font-medium text-white mb-2">
                   Phone Number *
                 </label>
                 <input
@@ -160,14 +160,14 @@ const ContactForm = () => {
                   required
                   value={formData.phone}
                   onChange={handleChange}
-                  className="w-full px-4 py-3 bg-card/10 border border-card/20 rounded-sm text-card placeholder:text-card/40 focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary transition-colors"
+                  className="w-full px-4 py-3 bg-white/20 border border-white/30 rounded-sm text-white placeholder:text-white/60 focus:outline-none focus:border-white focus:ring-1 focus:ring-white transition-colors"
                   placeholder="Your phone number"
                 />
               </div>
 
               {/* Email */}
               <div>
-                <label htmlFor="email" className="block text-sm font-medium text-card/80 mb-2">
+                <label htmlFor="email" className="block text-sm font-medium text-white mb-2">
                   Email Address *
                 </label>
                 <input
@@ -177,14 +177,14 @@ const ContactForm = () => {
                   required
                   value={formData.email}
                   onChange={handleChange}
-                  className="w-full px-4 py-3 bg-card/10 border border-card/20 rounded-sm text-card placeholder:text-card/40 focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary transition-colors"
+                  className="w-full px-4 py-3 bg-white/20 border border-white/30 rounded-sm text-white placeholder:text-white/60 focus:outline-none focus:border-white focus:ring-1 focus:ring-white transition-colors"
                   placeholder="Your email"
                 />
               </div>
 
               {/* Details */}
               <div>
-                <label htmlFor="details" className="block text-sm font-medium text-card/80 mb-2">
+                <label htmlFor="details" className="block text-sm font-medium text-white mb-2">
                   Brief Details
                 </label>
                 <textarea
@@ -193,7 +193,7 @@ const ContactForm = () => {
                   rows={4}
                   value={formData.details}
                   onChange={handleChange}
-                  className="w-full px-4 py-3 bg-card/10 border border-card/20 rounded-sm text-card placeholder:text-card/40 focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary transition-colors resize-none"
+                  className="w-full px-4 py-3 bg-white/20 border border-white/30 rounded-sm text-white placeholder:text-white/60 focus:outline-none focus:border-white focus:ring-1 focus:ring-white transition-colors resize-none"
                   placeholder="Briefly describe your situation (optional)"
                 />
               </div>
@@ -202,7 +202,7 @@ const ContactForm = () => {
               <button
                 type="submit"
                 disabled={isSubmitting}
-                className="w-full flex items-center justify-center gap-2 px-8 py-4 bg-primary text-primary-foreground font-medium rounded-sm hover:bg-primary/90 transition-colors shadow-gold disabled:opacity-70 disabled:cursor-not-allowed"
+                className="w-full flex items-center justify-center gap-2 px-8 py-4 bg-white text-primary font-medium rounded-sm hover:bg-white/90 transition-colors shadow-lg disabled:opacity-70 disabled:cursor-not-allowed"
               >
                 {isSubmitting ? (
                   <>
@@ -217,7 +217,7 @@ const ContactForm = () => {
                 )}
               </button>
 
-              <p className="text-xs text-card/50 text-center">
+              <p className="text-xs text-white/70 text-center">
                 All consultations are confidential and protected by solicitor-client privilege.
               </p>
             </form>
