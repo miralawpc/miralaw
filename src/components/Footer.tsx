@@ -7,7 +7,7 @@ const Footer = () => {
   };
 
   return (
-    <footer className="bg-navy text-card py-12 md:py-16">
+    <footer className="bg-[hsl(30_5%_42%)] text-white py-12 md:py-16">
       <div className="container-luxury px-4 md:px-8">
         <div className="flex flex-col md:flex-row items-center justify-between gap-8">
           {/* Logo & Copyright */}
@@ -17,14 +17,14 @@ const Footer = () => {
               alt="Mira Law" 
               className="h-10 w-auto brightness-0 invert"
             />
-            <p className="text-sm text-card/60">
+            <p className="text-sm text-white/60">
               © {new Date().getFullYear()} Mira Law. All rights reserved.
             </p>
           </div>
 
           {/* Address */}
           <div className="text-center md:text-left">
-            <p className="text-sm text-card/80">
+            <p className="text-sm text-white/80">
               130 Queens Quay, Suite 922<br />
               Toronto, ON M5A 4J9
             </p>
@@ -36,7 +36,7 @@ const Footer = () => {
               href="https://www.linkedin.com/in/mridulbhandari/"
               target="_blank"
               rel="noopener noreferrer"
-              className="w-10 h-10 flex items-center justify-center border border-card/20 rounded-sm hover:border-primary hover:text-primary transition-colors"
+              className="w-10 h-10 flex items-center justify-center border border-white/20 rounded-sm hover:border-primary hover:text-primary transition-colors"
               aria-label="LinkedIn"
             >
               <Linkedin className="w-5 h-5" />
