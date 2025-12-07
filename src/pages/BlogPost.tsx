@@ -6,76 +6,45 @@ import { blogPosts } from './Blog';
 
 const blogContent: Record<string, string> = {
   'what-to-do-if-arrested': `
-## Your Rights Upon Arrest Under the Canadian Charter
+Your Rights Upon Arrest Under the Canadian Charter
 
 When police place you under arrest in Ontario, you are immediately protected by Sections 7 through 14 of the Canadian Charter of Rights and Freedoms. These constitutional protections exist because the state wields enormous power, and our legal system recognizes that individuals need safeguards against potential abuses of that power.
 
-### Section 10(a): The Right to Know Why You Are Being Arrested
+The Right to Know Why You Are Being Arrested
 
-The moment you are detained or arrested, police must promptly inform you of the reasons for your arrest. This is not a mere formality—it is a constitutional requirement established in cases like R. v. Evans (1991). The information must be clear enough that you understand the substance of the allegations against you. If police fail to do this, any evidence obtained afterward may be excluded at trial under Section 24(2) of the Charter.
+The moment you are detained or arrested, police must promptly inform you of the reasons for your arrest under Section 10(a). This is not a mere formality—it is a constitutional requirement established in cases like R. v. Evans (1991). The information must be clear enough that you understand the substance of the allegations against you. If police fail to do this, any evidence obtained afterward may be excluded at trial under Section 24(2) of the Charter.
 
-### Section 10(b): The Right to Counsel
+The Right to Counsel
 
-This is arguably your most important right upon arrest. You have the right to retain and instruct counsel without delay, and to be informed of that right. The Supreme Court of Canada in R. v. Brydges (1990) established that police must also inform you of the availability of Legal Aid and duty counsel services.
+This is arguably your most important right upon arrest under Section 10(b). You have the right to retain and instruct counsel without delay, and to be informed of that right. The Supreme Court of Canada in R. v. Brydges (1990) established that police must also inform you of the availability of Legal Aid and duty counsel services.
 
-Once you invoke your right to counsel, police must:
+Once you invoke your right to counsel, police must provide you with a reasonable opportunity to contact a lawyer (including access to a telephone in private), cease questioning you until you have had the chance to speak with counsel, and not attempt to elicit incriminating statements through either direct questioning or more subtle techniques. The only exception is for roadside breath demands in impaired driving cases, where the Supreme Court has held that the right to counsel is suspended for this limited purpose.
 
-1. **Provide you with a reasonable opportunity to contact a lawyer** - This includes access to a telephone in private
-2. **Cease questioning you** - Police must hold off on any investigative procedures until you have had the chance to speak with counsel
-3. **Not attempt to elicit incriminating statements** - This protection extends to both direct questioning and more subtle techniques
-
-The only exception is for roadside breath demands in impaired driving cases, where the Supreme Court has held that the right to counsel is suspended for this limited purpose.
-
-### The Right to Remain Silent
+The Right to Remain Silent
 
 While not explicitly stated in Section 10, the right to silence is a fundamental principle of Canadian criminal law, derived from Section 7 of the Charter (the right to life, liberty, and security of the person). The Supreme Court confirmed in R. v. Hebert (1990) that the state cannot use its superior power to override an individual's decision to remain silent.
 
-What does this mean practically?
+What does this mean practically? You must identify yourself to police (name and address). Beyond that, you are not obligated to answer any questions. Your silence cannot be used against you at trial. Police cannot use tricks or undercover officers to circumvent your decision to remain silent.
 
-- You must identify yourself to police (name and address)
-- Beyond that, you are not obligated to answer any questions
-- Your silence cannot be used against you at trial
-- Police cannot use tricks or undercover officers to circumvent your decision to remain silent
+What You Should Do: A Step-by-Step Guide
 
-### What You Should Do: A Step-by-Step Guide
+Immediately upon arrest, stay calm and comply physically with the arrest—resisting arrest is a separate criminal offence under Section 129 of the Criminal Code, and it will only make your situation worse. Clearly and unambiguously state: "I want to speak to a lawyer." Use these exact words. Do not say "maybe I should talk to a lawyer" or "do you think I need a lawyer?" After invoking your right to counsel, remain silent and politely decline to answer questions by saying "I will not be answering any questions until I speak with my lawyer."
 
-**Immediately upon arrest:**
+At the police station, contact a criminal defence lawyer immediately. If you do not have a lawyer, call duty counsel (the number will be provided to you) as a temporary measure, but retain private counsel as soon as possible. Do not consent to searches—if police ask for permission to search your home, vehicle, or electronic devices, politely decline by saying "I do not consent to any searches." Do not provide statements, written or recorded, even if police suggest it will help you.
 
-1. **Stay calm and comply physically with the arrest** - Resisting arrest is a separate criminal offence under Section 129 of the Criminal Code, and it will only make your situation worse
-2. **Clearly and unambiguously state: "I want to speak to a lawyer"** - Use these exact words. Do not say "maybe I should talk to a lawyer" or "do you think I need a lawyer?"
-3. **After invoking your right to counsel, remain silent** - Politely decline to answer questions by saying "I will not be answering any questions until I speak with my lawyer"
+Document everything you can remember: note the names and badge numbers of officers involved, remember the timeline of events (when were you stopped, when were you read your rights, when did you first request a lawyer), and recall what was said by both you and the officers.
 
-**At the police station:**
+Common Mistakes That Damage Cases
 
-4. **Contact a criminal defence lawyer immediately** - If you do not have a lawyer, call duty counsel (the number will be provided to you) as a temporary measure, but retain private counsel as soon as possible
-5. **Do not consent to searches** - If police ask for permission to search your home, vehicle, or electronic devices, politely decline. Say: "I do not consent to any searches"
-6. **Do not provide statements, written or recorded** - Even if police suggest it will help you, providing a statement almost never benefits the accused
+Trying to explain yourself is a common mistake. Many people believe that if they just explain what happened, police will understand and let them go. This virtually never happens. Police are trained interrogators who use sophisticated psychological techniques. Even truthful statements can be taken out of context, misremembered, or used to build a case against you.
 
-**Document everything you can remember:**
+Believing police promises is another mistake. Police are legally permitted to lie to you during investigations. Promises that "things will go easier if you cooperate" are not binding and often not true. The only person whose advice you should trust is your own lawyer.
 
-7. **Note the names and badge numbers of officers involved**
-8. **Remember the timeline of events** - When were you stopped? When were you read your rights? When did you first request a lawyer?
-9. **Recall what was said** - Both by you and by the officers
+Consenting to searches can be damaging. If police had the legal authority to search, they would not be asking for your permission. When you consent, you waive important constitutional protections and make it much harder to challenge any evidence found.
 
-### Common Mistakes That Damage Cases
+Talking to cellmates or friends is also problematic. Conversations with cellmates are not privileged and can be used against you. Similarly, phone calls from jail (except to your lawyer) are recorded. Do not discuss your case with anyone except your lawyer.
 
-**Mistake #1: Trying to explain yourself**
-
-Many people believe that if they just explain what happened, police will understand and let them go. This virtually never happens. Police are trained interrogators who use sophisticated psychological techniques. Even truthful statements can be taken out of context, misremembered, or used to build a case against you.
-
-**Mistake #2: Believing police promises**
-
-Police are legally permitted to lie to you during investigations. Promises that "things will go easier if you cooperate" are not binding and often not true. The only person whose advice you should trust is your own lawyer.
-
-**Mistake #3: Consenting to searches**
-
-If police had the legal authority to search, they would not be asking for your permission. When you consent, you waive important constitutional protections and make it much harder to challenge any evidence found.
-
-**Mistake #4: Talking to cellmates or friends**
-
-Conversations with cellmates are not privileged and can be used against you. Similarly, phone calls from jail (except to your lawyer) are recorded. Do not discuss your case with anyone except your lawyer.
-
-### The Importance of Early Legal Intervention
+The Importance of Early Legal Intervention
 
 The decisions you make in the first hours after arrest can determine the outcome of your entire case. Evidence can be preserved or lost, Charter arguments can be strengthened or waived, and the foundation for your defence is established in these critical early moments. Contact a criminal defence lawyer immediately—most offer 24/7 emergency lines for exactly this reason.
   `,
@@ -234,165 +203,87 @@ Why Early Legal Intervention Is Critical
 Impaired driving cases are document-intensive. Your lawyer needs to obtain disclosure promptly, including the Certificate of Analysis, Approved Instrument maintenance and calibration records, officer training records, video footage (if available), and communications logs. Some evidence (like dispatch recordings) may be destroyed after a limited time. Engaging counsel immediately ensures that all relevant evidence is preserved for your defence.
   `,
   'criminal-record-employment': `
-## How a Criminal Record Affects Your Career: A Comprehensive Guide
+How a Criminal Record Affects Your Career
 
 A criminal record can create significant barriers to employment, professional licensing, and career advancement. Understanding exactly how criminal records work in Canada—and what options exist for managing their impact—is essential for anyone facing charges or living with a past conviction.
 
-### What Exactly Is a Criminal Record?
+What Exactly Is a Criminal Record?
 
-In Canada, a criminal record is created when you are convicted of an offence under the Criminal Code or certain other federal statutes. It is maintained by the Royal Canadian Mounted Police (RCMP) in the Canadian Police Information Centre (CPIC) database.
+In Canada, a criminal record is created when you are convicted of an offence under the Criminal Code or certain other federal statutes. It is maintained by the Royal Canadian Mounted Police (RCMP) in the Canadian Police Information Centre (CPIC) database. Importantly, arrests, charges, and even acquittals can also appear in police databases, though they are not technically part of your "criminal record." This distinction matters for background checks.
 
-Importantly, arrests, charges, and even acquittals can also appear in police databases, though they are not technically part of your "criminal record." This distinction matters for background checks.
+Types of Background Checks
 
-### Types of Background Checks
+Employers use different levels of background checks depending on the position.
 
-Employers use different levels of background checks depending on the position:
+Criminal Record Check (Basic)
 
-**1. Criminal Record Check (Basic)**
+This search checks the CPIC database for convictions. It will reveal convictions for which no record suspension (pardon) has been granted, outstanding charges and warrants, and certain court orders (peace bonds, probation). It will NOT typically reveal pardoned convictions, absolute or conditional discharges (after the applicable waiting period), withdrawn or dismissed charges, or acquittals.
 
-This search checks the CPIC database for convictions. It will reveal:
+Criminal Record and Judicial Matters Check
 
-- Convictions for which no record suspension (pardon) has been granted
-- Outstanding charges and warrants
-- Certain court orders (peace bonds, probation)
+This more detailed check includes everything in a basic check plus outstanding charges, judicial orders (probation, prohibition orders), and certain non-conviction dispositions.
 
-It will NOT typically reveal:
+Vulnerable Sector Check
 
-- Pardoned convictions
-- Absolute or conditional discharges (after the applicable waiting period)
-- Withdrawn or dismissed charges
-- Acquittals
+Required for positions involving children or vulnerable adults, this is the most comprehensive check. It includes everything in the judicial matters check, a flag for any record suspension for sexual offences (requiring further investigation), and local police records, which may include contact with police even without charges.
 
-**2. Criminal Record and Judicial Matters Check**
+Sectors Most Affected by Criminal Records
 
-This more detailed check includes everything in a basic check plus:
+Certain industries have heightened scrutiny for criminal records.
 
-- Outstanding charges
-- Judicial orders (probation, prohibition orders)
-- Certain non-conviction dispositions
-
-**3. Vulnerable Sector Check**
-
-Required for positions involving children or vulnerable adults, this is the most comprehensive check. It includes:
-
-- Everything in the judicial matters check
-- A flag for any record suspension for sexual offences (requiring further investigation)
-- Local police records, which may include contact with police even without charges
-
-### Sectors Most Affected by Criminal Records
-
-Certain industries have heightened scrutiny for criminal records:
-
-**Healthcare**
-
-Regulated health professions (nurses, physicians, pharmacists, etc.) require disclosure of criminal records to their regulatory colleges. A record does not automatically bar you from practicing, but it triggers a review process. Offences involving dishonesty, violence, or sexual misconduct are viewed most seriously.
-
-**Education**
+Healthcare professionals (nurses, physicians, pharmacists, etc.) are required to disclose criminal records to their regulatory colleges. A record does not automatically bar you from practicing, but it triggers a review process. Offences involving dishonesty, violence, or sexual misconduct are viewed most seriously.
 
 Teachers and school employees typically require vulnerable sector checks. Convictions for violence, sexual offences, or drug trafficking are often disqualifying. Regulatory bodies may also impose conditions or suspensions.
 
-**Financial Services**
-
 Banks, investment firms, and insurance companies conduct thorough background checks. Offences involving fraud, theft, or dishonesty are particularly problematic. IIROC and other regulators must be notified of criminal convictions.
-
-**Law and Law Enforcement**
 
 Lawyers must disclose criminal convictions to their law society. Police services require extensive background checks and typically will not hire anyone with a criminal record.
 
-**Transportation**
-
 Commercial drivers, pilots, and those working at airports or ports require clean records for security clearances. Impaired driving convictions are especially relevant for driving-related positions.
-
-**Government and Security**
 
 Federal government positions often require security clearances. Even old or minor convictions can affect clearance eligibility.
 
-### Your Rights as a Job Applicant
+Your Rights as a Job Applicant
 
-The Ontario Human Rights Code provides important protections:
-
-**Pardoned Offences**
+The Ontario Human Rights Code provides important protections.
 
 It is discriminatory for an employer to refuse to hire you based on a pardoned conviction. If you have received a record suspension, you are not required to disclose that conviction.
 
-**Relevance Requirement**
-
 Even for non-pardoned convictions, employers can only consider records that are reasonably related to the job. A 20-year-old theft conviction may not be relevant to a current accounting position, particularly if you can demonstrate rehabilitation.
-
-**Duty to Accommodate**
 
 In some circumstances, employers have a duty to accommodate employees with criminal records, particularly if the record is related to a disability (such as addiction).
 
-### Discharges: Absolute and Conditional
+Discharges: Absolute and Conditional
 
-Not all criminal convictions result in a permanent record. For less serious offences, courts can grant:
+Not all criminal convictions result in a permanent record. For less serious offences, courts can grant discharges.
 
-**Conditional Discharge**
+A conditional discharge means you are found guilty but not convicted. You must complete a period of probation. After completing the conditions and waiting one year (for summary offences) or three years (for indictable offences), the discharge is removed from CPIC.
 
-You are found guilty but not convicted. You must complete a period of probation. After completing the conditions and waiting one year (for summary offences) or three years (for indictable offences), the discharge is removed from CPIC.
+An absolute discharge is similar, but with no probation conditions. The discharge is removed from CPIC after one year. Discharges appear on vulnerable sector checks during the waiting period but should not appear afterward.
 
-**Absolute Discharge**
-
-Same as conditional, but with no probation conditions. The discharge is removed from CPIC after one year.
-
-Discharges appear on vulnerable sector checks during the waiting period but should not appear afterward.
-
-### Record Suspensions (Pardons)
+Record Suspensions (Pardons)
 
 A record suspension (formerly called a pardon) seals your criminal record from most background checks. It does not erase the record—it still exists—but it is kept separate from regular CPIC searches.
 
-**Eligibility Waiting Periods (from completion of sentence):**
+Eligibility waiting periods from completion of sentence are 5 years for summary conviction offences and 10 years for indictable offences. The waiting period begins when you have completed all elements of your sentence, including fines, probation, and any driving prohibitions.
 
-- Summary conviction offences: 5 years
-- Indictable offences: 10 years
+The application process involves obtaining your criminal record from the RCMP, obtaining court documents for each conviction, gathering proof of good conduct (employer letters, community involvement), completing the detailed application form, paying the application fee, and submitting to the Parole Board of Canada. The process typically takes 6 to 12 months. There is no guarantee of approval—the Parole Board exercises discretion.
 
-The waiting period begins when you have completed all elements of your sentence, including fines, probation, and any driving prohibitions.
+Important limitations include that sexual offences against minors are flagged on vulnerable sector checks even after a pardon, the United States does not recognize Canadian pardons for immigration purposes, and a record suspension can be revoked if you commit a new offence.
 
-**Application Process:**
+File Destruction
 
-1. Obtain your criminal record from the RCMP
-2. Obtain court documents for each conviction
-3. Gather proof of good conduct (employer letters, community involvement)
-4. Complete the detailed application form
-5. Pay the application fee ($50 in 2023, though this may change)
-6. Submit to the Parole Board of Canada
+If your charges were withdrawn, dismissed, stayed, or you were acquitted, you should not have a conviction record. However, fingerprints and photographs taken during the arrest process may remain in police databases. You can apply to have these records destroyed by applying to the RCMP for purge of non-conviction records and to the relevant police service for local police records. This process is important because these records can appear on some background checks, particularly at the local level.
 
-The process typically takes 6 to 12 months. There is no guarantee of approval—the Parole Board exercises discretion.
+Strategic Considerations When Facing Charges
 
-**Limitations of Record Suspensions:**
-
-- Sexual offences against minors are flagged on vulnerable sector checks even after a pardon
-- The United States does not recognize Canadian pardons for immigration purposes
-- A record suspension can be revoked if you commit a new offence
-
-### File Destruction: When Records Should Not Exist
-
-If your charges were withdrawn, dismissed, stayed, or you were acquitted, you should not have a conviction record. However, fingerprints and photographs taken during the arrest process may remain in police databases.
-
-You can apply to have these records destroyed:
-
-1. For RCMP records: Apply to the RCMP for purge of non-conviction records
-2. For local police records: Apply to the relevant police service
-
-This process is important because these records can appear on some background checks, particularly at the local level.
-
-### Strategic Considerations When Facing Charges
-
-If you are currently facing criminal charges, the long-term impact on your employment should be a key consideration in your defence strategy:
-
-**Seeking Discharges**
+If you are currently facing criminal charges, the long-term impact on your employment should be a key consideration in your defence strategy.
 
 For eligible offences, your lawyer should advocate for a discharge rather than a conviction, even if the sentence is otherwise the same.
 
-**Negotiating Reduced Charges**
-
 A conviction for a less serious offence may have fewer employment consequences. For example, negotiating an impaired driving charge down to careless driving (a provincial offence, not criminal) avoids a criminal record entirely.
 
-**Protecting Professional Licenses**
-
 Certain plea resolutions may be less damaging to professional standing. Regulatory bodies care about the specific circumstances, not just the legal outcome.
-
-**Documentation for Future Applications**
 
 Building a record of rehabilitation—treatment completion, community involvement, positive employment—will strengthen future applications for record suspensions or explanations to employers.
   `
