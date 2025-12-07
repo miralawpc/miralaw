@@ -570,13 +570,13 @@ const BlogPost = () => {
                 className="text-muted-foreground leading-relaxed space-y-6"
                 dangerouslySetInnerHTML={{ 
                   __html: content
-                    .replace(/## (.*)/g, '<h2 class="font-heading text-2xl font-semibold text-foreground mt-10 mb-4">$1</h2>')
-                    .replace(/### (.*)/g, '<h3 class="font-heading text-xl font-semibold text-foreground mt-8 mb-3">$1</h3>')
+                    .replace(/^## (.*)$/gm, '<h2 class="font-heading text-2xl font-semibold text-foreground mt-10 mb-4">$1</h2>')
+                    .replace(/^### (.*)$/gm, '<h3 class="font-heading text-xl font-semibold text-foreground mt-8 mb-3">$1</h3>')
                     .replace(/\*\*(.*?)\*\*/g, '<strong class="text-foreground font-medium">$1</strong>')
-                    .replace(/- (.*)/g, '<li class="ml-4">$1</li>')
-                    .replace(/(\d+)\. (.*)/g, '<li class="ml-4"><span class="text-primary font-medium">$1.</span> $2</li>')
+                    .replace(/^- (.*)$/gm, '<li class="ml-4">$1</li>')
+                    .replace(/^(\d+)\. (.*)$/gm, '<li class="ml-4"><span class="text-primary font-medium">$1.</span> $2</li>')
                     .split('\n\n')
-                    .map(p => p.startsWith('<') ? p : `<p>${p}</p>`)
+                    .map(p => p.trim().startsWith('<') ? p : p.trim() ? `<p>${p}</p>` : '')
                     .join('')
                 }}
               />
