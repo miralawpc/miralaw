@@ -32,7 +32,7 @@ const Header = () => {
     <>
       <header className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${isScrolled ? 'shadow-elegant' : ''}`}>
         {/* Top Bar */}
-        <div className="bg-[#898989] border-b border-[#7a7a7a]">
+        <div className="bg-[hsl(30_5%_36%)] border-b border-[hsl(30_5%_30%)]">
           <div className="container-luxury flex items-center justify-between py-2 px-4 md:px-8">
             <div className="hidden md:flex items-center gap-2 text-sm text-[hsl(0_0%_75%)]">
               <MapPin className="w-4 h-4 text-primary" />
@@ -57,7 +57,7 @@ const Header = () => {
         </div>
 
         {/* Main Navigation */}
-        <div className="bg-[#898989] border-b border-[#7a7a7a]">
+        <div className="bg-[hsl(30_5%_36%)] border-b border-[hsl(30_5%_30%)]">
           <div className="container-luxury flex items-center justify-between px-4 md:px-8 h-24 sm:h-32 md:h-40">
             {/* Logo */}
             <button 
@@ -88,7 +88,7 @@ const Header = () => {
             {/* CTA Button Desktop */}
             <button
               onClick={() => scrollToSection('contact-form')}
-              className="hidden md:block px-6 py-2.5 bg-[hsl(0_0%_95%)] text-[#898989] font-medium text-sm rounded-sm hover:bg-[hsl(0_0%_85%)] transition-colors"
+              className="hidden md:block px-6 py-2.5 bg-[hsl(0_0%_95%)] text-[hsl(30_5%_36%)] font-medium text-sm rounded-sm hover:bg-[hsl(0_0%_85%)] transition-colors"
             >
               Get Help Now
             </button>
