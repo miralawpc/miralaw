@@ -80,124 +80,77 @@ Conversations with cellmates are not privileged and can be used against you. Sim
 The decisions you make in the first hours after arrest can determine the outcome of your entire case. Evidence can be preserved or lost, Charter arguments can be strengthened or waived, and the foundation for your defence is established in these critical early moments. Contact a criminal defence lawyer immediately—most offer 24/7 emergency lines for exactly this reason.
   `,
   'understanding-bail-process': `
-## The Constitutional Right to Bail in Canada
+The Constitutional Right to Bail in Canada
 
 Section 11(e) of the Canadian Charter of Rights and Freedoms guarantees that any person charged with an offence has the right "not to be denied reasonable bail without just cause." This constitutional protection reflects a fundamental principle: in Canada, you are presumed innocent until proven guilty, and pre-trial detention should be the exception, not the rule.
 
-### The Legal Framework: The Criminal Code and Bail
+The Legal Framework
 
 The bail provisions are found in Part XVI of the Criminal Code, specifically Sections 493 to 529. These sections were significantly amended by Bill C-75 in 2019, which reinforced the "ladder principle"—the idea that release should be on the least restrictive terms necessary.
 
-### Types of Release: The Ladder Principle
+Types of Release: The Ladder Principle
 
-The law requires police and courts to consider release options in a specific order, starting with the least restrictive:
+The law requires police and courts to consider release options in a specific order, starting with the least restrictive.
 
-**1. Release by Police (Section 498-499)**
+Release by Police (Section 498-499)
 
-For many offences, police have the authority to release you directly from the station. This can take several forms:
+For many offences, police have the authority to release you directly from the station. This can take several forms: an Appearance Notice (a simple document requiring you to appear in court on a specified date), an Undertaking to Police (release with conditions such as no contact with complainants, curfews, or abstaining from alcohol), or Release on Recognizance (a promise to pay a specified amount if you fail to appear, with no money deposited upfront).
 
-- **Appearance Notice**: A simple document requiring you to appear in court on a specified date
-- **Undertaking to Police**: Release with conditions (such as no contact with complainants, curfews, or abstaining from alcohol)
-- **Release on recognizance**: A promise to pay a specified amount if you fail to appear (no money is deposited upfront)
-
-**2. Release by a Justice (Bail Hearing)**
+Release by a Justice (Bail Hearing)
 
 If police do not release you, you must be brought before a Justice of the Peace or Judge within 24 hours (or as soon as practicable) for a bail hearing, known formally as a "show cause" hearing.
 
-### The Three Grounds for Detention
+The Three Grounds for Detention
 
-At a bail hearing, the Crown can argue for your detention on three grounds, established in Section 515(10) of the Criminal Code:
+At a bail hearing, the Crown can argue for your detention on three grounds, established in Section 515(10) of the Criminal Code.
 
-**Primary Ground (Section 515(10)(a)): Ensuring Attendance in Court**
+Primary Ground: Ensuring Attendance in Court
 
-The Crown argues you are a flight risk. Factors considered include:
+Under Section 515(10)(a), the Crown argues you are a flight risk. Factors considered include your ties to the community (family, employment, property ownership), your criminal record (particularly any history of failing to appear), your residency status in Canada, and the strength of the Crown's case.
 
-- Your ties to the community (family, employment, property ownership)
-- Your criminal record, particularly any history of failing to appear
-- Your residency status in Canada
-- The strength of the Crown's case (ironically, a weak case can be a flight risk factor)
+Secondary Ground: Protection of Public Safety
 
-**Secondary Ground (Section 515(10)(b)): Protection of Public Safety**
+Under Section 515(10)(b), the Crown argues you pose a danger to the public or specific individuals. This is often the most contested ground, particularly in cases involving allegations of violence. Factors include the nature and circumstances of the alleged offence, your criminal history (especially for similar offences), any history of domestic violence, and whether the alleged offence was committed while on bail for another matter.
 
-The Crown argues you pose a danger to the public or specific individuals. This is often the most contested ground, particularly in cases involving allegations of violence. Factors include:
+Tertiary Ground: Maintaining Confidence in the Justice System
 
-- The nature and circumstances of the alleged offence
-- Your criminal history, especially for similar offences
-- Any history of domestic violence
-- Whether the alleged offence was committed while on bail for another matter
+Under Section 515(10)(c), this is the most controversial ground, used only in exceptional circumstances. The Crown must show that detention is necessary to maintain public confidence in the administration of justice, considering the apparent strength of the prosecution's case, the gravity of the offence, the circumstances surrounding its commission, and the potential for a lengthy prison sentence. The Supreme Court in R. v. St-Cloud (2015) emphasized this ground should be used sparingly.
 
-**Tertiary Ground (Section 515(10)(c)): Maintaining Confidence in the Justice System**
+Reverse Onus Situations
 
-This is the most controversial ground, used only in exceptional circumstances. The Crown must show that detention is necessary to maintain public confidence in the administration of justice, considering:
+In certain serious cases, the burden shifts to you to show why you should be released. These "reverse onus" situations include murder charges, certain firearms offences, criminal organization offences, terrorism offences, offences allegedly committed while already on bail for another indictable offence, and allegations of intimate partner violence where you have a prior conviction for violence against an intimate partner.
 
-- The apparent strength of the prosecution's case
-- The gravity of the offence
-- The circumstances surrounding its commission
-- The potential for a lengthy prison sentence
+Building a Strong Bail Plan
 
-The Supreme Court in R. v. St-Cloud (2015) emphasized this ground should be used sparingly and only where release would shock the conscience of reasonable, informed members of the public.
+A successful bail plan addresses the Crown's concerns directly.
 
-### Reverse Onus Situations
+A Suitable Surety
 
-In certain serious cases, the burden shifts to you to show why you should be released. These "reverse onus" situations include:
+A surety is someone who agrees to supervise you and ensure compliance with your bail conditions. The ideal surety has no criminal record (or a very dated one), knows you well enough to exercise meaningful supervision, has sufficient financial resources to pledge, understands the seriousness of their obligation, and can articulate a plan for supervision.
 
-- Murder charges
-- Certain firearms offences
-- Criminal organization offences
-- Terrorism offences
-- Offences allegedly committed while already on bail for another indictable offence
-- Allegations of intimate partner violence where you have a prior conviction for violence against an intimate partner
-
-### Building a Strong Bail Plan
-
-A successful bail plan addresses the Crown's concerns directly. Key components include:
-
-**A Suitable Surety**
-
-A surety is someone who agrees to supervise you and ensure compliance with your bail conditions. The ideal surety:
-
-- Has no criminal record (or a very dated one)
-- Knows you well enough to exercise meaningful supervision
-- Has sufficient financial resources to pledge (though actual cash deposits are rare)
-- Understands the seriousness of their obligation
-- Can articulate a plan for supervision
-
-**A Stable Residence**
+A Stable Residence
 
 The court wants to know you have a fixed address where you can be located. Living with your surety is often preferred.
 
-**Employment or Education**
+Employment or Education
 
 Demonstrating that you have productive activities and reasons to remain in the community strengthens your application.
 
-**Addressing Specific Concerns**
+Addressing Specific Concerns
 
 If the allegation involves alcohol, proposing abstention and treatment shows the court you are taking the matter seriously. If it involves an alleged victim, robust no-contact provisions are essential.
 
-### The Bail Hearing Process
+The Bail Hearing Process
 
-**Timing**: You have the right to a bail hearing within 24 hours of arrest, though it is sometimes strategically advisable to adjourn to prepare a stronger application.
+You have the right to a bail hearing within 24 hours of arrest, though it is sometimes strategically advisable to adjourn to prepare a stronger application. Bail hearings operate on relaxed evidentiary rules. The Crown typically reads in a summary of allegations (the "synopsis") and your criminal record. Defence counsel can call witnesses (including proposed sureties) and present documentary evidence. The Justice will either release you (with or without conditions), detain you, or in some cases, order a detention review at a later date.
 
-**Evidence**: Bail hearings operate on relaxed evidentiary rules. The Crown typically reads in a summary of allegations (the "synopsis") and your criminal record. Defence counsel can call witnesses (including proposed sureties) and present documentary evidence.
+If Bail Is Denied
 
-**Decision**: The Justice will either release you (with or without conditions), detain you, or in some cases, order a detention review at a later date.
+A denial of bail is not the end. You can seek a bail review before a Superior Court Judge under Section 520/521, bring a new bail application if circumstances have changed (such as a new surety or changed living arrangements), or apply for release pending appeal if you are ultimately convicted.
 
-### If Bail Is Denied: Your Options
+Why Legal Representation Matters
 
-A denial of bail is not the end. You can:
-
-1. **Seek a bail review** before a Superior Court Judge under Section 520/521
-2. **Bring a new bail application** if circumstances have changed (e.g., a new surety, changed living arrangements)
-3. **Apply for release pending appeal** if you are ultimately convicted
-
-### Why Legal Representation Matters
-
-Studies consistently show that accused persons represented by counsel at bail hearings are significantly more likely to be released, and on less restrictive conditions. An experienced criminal defence lawyer knows how to:
-
-- Prepare sureties for cross-examination
-- Anticipate and address Crown concerns
-- Present your case in the most favourable light
-- Navigate the procedural requirements efficiently
+Studies consistently show that accused persons represented by counsel at bail hearings are significantly more likely to be released, and on less restrictive conditions. An experienced criminal defence lawyer knows how to prepare sureties for cross-examination, anticipate and address Crown concerns, present your case in the most favourable light, and navigate the procedural requirements efficiently.
   `,
   'impaired-driving-charges': `
 Impaired driving offences carry some of the most severe consequences in Canadian criminal law, including lengthy driving prohibitions and far-reaching collateral consequences. The legal landscape has also changed dramatically with Bill C-46 (2018), which introduced new offences and expanded police powers.
