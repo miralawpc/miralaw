@@ -55,13 +55,13 @@ const IntroSection = () => {
             </h3>
             <div className="space-y-4 text-muted-foreground leading-relaxed">
               <p>
-                For as long as I can remember, I knew I wanted to be a criminal defence lawyer. The idea of standing up for individuals against the immense power of the state—ensuring that everyone receives a fair trial—has always been my calling.
+                From a young age, Mira Bhandari knew she wanted to be a criminal defence lawyer. The idea of standing up for individuals against the immense power of the state—ensuring that everyone receives a fair trial—has always been her calling.
               </p>
               <p>
-                I articled at one of Toronto's top criminal defence firms in the heart of downtown, where I was mentored by some of the most respected names in the field. After completing my articles, I continued as an associate, handling a wide range of criminal matters from bail hearings to complex trials.
+                Mira articled at one of Toronto's top criminal defence firms in the heart of downtown, where she was mentored by some of the most respected names in the field. After completing her articles, she continued as an associate, handling a wide range of criminal matters from bail hearings to complex trials.
               </p>
               <p>
-                This experience gave me invaluable courtroom skills and a deep understanding of how to build winning defence strategies. Now, with Mira Law, I bring that same level of dedication and expertise to every client I represent.
+                This experience gave her invaluable courtroom skills and a deep understanding of how to build winning defence strategies. Now, with Mira Law, she brings that same level of dedication and expertise to every client she represents.
               </p>
             </div>
           </div>
