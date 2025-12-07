@@ -58,7 +58,7 @@ const Header = () => {
 
         {/* Main Navigation */}
         <div className="bg-background/95 backdrop-blur-md border-b border-border/50">
-          <div className="container-luxury flex items-center justify-between px-4 md:px-8 h-16 sm:h-20 md:h-24">
+          <div className="container-luxury flex items-center justify-between px-4 md:px-8 h-24 sm:h-32 md:h-40">
             {/* Logo */}
             <button 
               onClick={() => scrollToSection('top')}
