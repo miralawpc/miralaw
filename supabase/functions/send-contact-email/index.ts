@@ -63,7 +63,7 @@ const handler = async (req: Request): Promise<Response> => {
         },
         body: JSON.stringify({
           from: "Mira Law <mira@miralaw.ca>",
-          to: ["mira@miralaw.ca", "neelmp.6@gmail.com"],
+          to: ["mira@miralaw.ca", "mridul2712@icloud.com"],
           reply_to: email,
           subject: `New Consultation Request: ${name}`,
           html: `
