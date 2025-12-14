@@ -14,7 +14,39 @@ export type Database = {
   }
   public: {
     Tables: {
-      [_ in never]: never
+      sitemap_routes: {
+        Row: {
+          changefreq: string
+          created_at: string
+          id: string
+          is_blog_post: boolean
+          lastmod: string
+          path: string
+          priority: number
+          updated_at: string
+        }
+        Insert: {
+          changefreq?: string
+          created_at?: string
+          id?: string
+          is_blog_post?: boolean
+          lastmod?: string
+          path: string
+          priority?: number
+          updated_at?: string
+        }
+        Update: {
+          changefreq?: string
+          created_at?: string
+          id?: string
+          is_blog_post?: boolean
+          lastmod?: string
+          path?: string
+          priority?: number
+          updated_at?: string
+        }
+        Relationships: []
+      }
     }
     Views: {
       [_ in never]: never
