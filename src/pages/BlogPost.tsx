@@ -2,6 +2,7 @@ import { useParams, Link, Navigate } from 'react-router-dom';
 import { Calendar, ArrowLeft, Clock } from 'lucide-react';
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
+import SEOHead from '@/components/SEOHead';
 import { blogPosts } from './Blog';
 
 const blogContent: Record<string, string> = {
@@ -299,93 +300,139 @@ const BlogPost = () => {
     return <Navigate to="/blog" replace />;
   }
 
+  // Generate Article Schema
+  const articleSchema = {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": post.title,
+    "description": post.excerpt,
+    "datePublished": post.date,
+    "dateModified": post.date,
+    "author": {
+      "@type": "Person",
+      "name": "Mira Bhandari",
+      "url": "https://miralaw.ca",
+      "jobTitle": "Criminal Defence Lawyer"
+    },
+    "publisher": {
+      "@type": "LegalService",
+      "name": "Mira Law",
+      "url": "https://miralaw.ca",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://miralaw.ca/favicon.png"
+      }
+    },
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": `https://miralaw.ca/blog/${slug}`
+    }
+  };
+
   return (
     <div className="min-h-screen bg-background">
+      <SEOHead
+        title={post.title}
+        description={post.excerpt}
+        canonical={`https://miralaw.ca/blog/${slug}`}
+        ogType="article"
+        articlePublishedTime={post.date}
+        articleAuthor="Mira Bhandari"
+      />
+      
+      {/* JSON-LD Schema */}
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema) }}
+      />
+      
       <Header />
       
       <main className="pt-40 md:pt-48">
-        {/* Article Header */}
-        <section className="section-padding bg-card">
-          <div className="container-luxury px-4 md:px-8">
-            <div className="max-w-3xl mx-auto">
-              <Link 
-                to="/blog"
-                className="inline-flex items-center gap-2 text-sm text-muted-foreground hover:text-primary transition-colors mb-8"
-              >
-                <ArrowLeft className="w-4 h-4" />
-                Back to Blog
-              </Link>
-              
-              <div className="flex items-center gap-4 mb-4">
-                <span className="text-xs font-medium text-primary uppercase tracking-wider">
-                  {post.category}
-                </span>
-              </div>
-              
-              <h1 className="font-heading text-3xl sm:text-4xl lg:text-5xl font-semibold text-foreground mb-6">
-                {post.title}
-              </h1>
-              
-              <div className="flex items-center gap-6 text-sm text-muted-foreground">
-                <div className="flex items-center gap-2">
-                  <Calendar className="w-4 h-4" />
-                  <time dateTime={post.date}>
-                    {new Date(post.date).toLocaleDateString('en-CA', {
-                      year: 'numeric',
-                      month: 'long',
-                      day: 'numeric'
-                    })}
-                  </time>
+        <article>
+          {/* Article Header */}
+          <section className="section-padding bg-card">
+            <div className="container-luxury px-4 md:px-8">
+              <div className="max-w-3xl mx-auto">
+                <Link 
+                  to="/blog"
+                  className="inline-flex items-center gap-2 text-sm text-muted-foreground hover:text-primary transition-colors mb-8"
+                >
+                  <ArrowLeft className="w-4 h-4" />
+                  Back to Blog
+                </Link>
+                
+                <div className="flex items-center gap-4 mb-4">
+                  <span className="text-xs font-medium text-primary uppercase tracking-wider">
+                    {post.category}
+                  </span>
                 </div>
-                <div className="flex items-center gap-2">
-                  <Clock className="w-4 h-4" />
-                  <span>{post.readTime}</span>
+                
+                <h1 className="font-heading text-3xl sm:text-4xl lg:text-5xl font-semibold text-foreground mb-6">
+                  {post.title}
+                </h1>
+                
+                <div className="flex items-center gap-6 text-sm text-muted-foreground">
+                  <div className="flex items-center gap-2">
+                    <Calendar className="w-4 h-4" />
+                    <time dateTime={post.date}>
+                      {new Date(post.date).toLocaleDateString('en-CA', {
+                        year: 'numeric',
+                        month: 'long',
+                        day: 'numeric'
+                      })}
+                    </time>
+                  </div>
+                  <div className="flex items-center gap-2">
+                    <Clock className="w-4 h-4" />
+                    <span>{post.readTime}</span>
+                  </div>
                 </div>
               </div>
             </div>
-          </div>
-        </section>
+          </section>
 
-        {/* Article Content */}
-        <section className="section-padding bg-background">
-          <div className="container-luxury px-4 md:px-8">
-            <article className="max-w-3xl mx-auto">
-              <div 
-                className="text-muted-foreground leading-relaxed"
-                dangerouslySetInnerHTML={{ 
-                  __html: content
-                    .split('\n\n')
-                    .filter(p => p.trim())
-                    .map(p => {
-                      const trimmed = p.trim();
-                      // Check if it's a heading (single line, no period at end, under 80 chars)
-                      if (!trimmed.includes('\n') && trimmed.length < 80 && !trimmed.endsWith('.') && !trimmed.startsWith('-') && !trimmed.match(/^\d+\./)) {
-                        return `<h3 class="font-heading text-xl font-semibold text-foreground mt-12 mb-4">${trimmed}</h3>`;
-                      }
-                      return `<p class="mb-6 text-base leading-7">${trimmed}</p>`;
-                    })
-                    .join('')
-                }}
-              />
-            </article>
-            
-            {/* CTA */}
-            <div className="max-w-3xl mx-auto mt-16 p-8 bg-card rounded-sm border-2 border-primary text-center">
-              <h3 className="font-heading text-2xl font-semibold text-foreground mb-4">
-                Need Legal Assistance?
-              </h3>
-              <p className="text-muted-foreground mb-6">
-                If you're facing criminal charges, contact Mira Law for a free consultation.
-              </p>
-              <Link
-                to="/#contact-form"
-                className="inline-block px-8 py-3 bg-primary text-white font-medium rounded-sm hover:bg-primary/90 transition-colors"
-              >
-                Book a Free Consultation
-              </Link>
+          {/* Article Content */}
+          <section className="section-padding bg-background">
+            <div className="container-luxury px-4 md:px-8">
+              <div className="max-w-3xl mx-auto">
+                <div 
+                  className="text-muted-foreground leading-relaxed"
+                  dangerouslySetInnerHTML={{ 
+                    __html: content
+                      .split('\n\n')
+                      .filter(p => p.trim())
+                      .map(p => {
+                        const trimmed = p.trim();
+                        // Check if it's a heading (single line, no period at end, under 80 chars)
+                        if (!trimmed.includes('\n') && trimmed.length < 80 && !trimmed.endsWith('.') && !trimmed.startsWith('-') && !trimmed.match(/^\d+\./)) {
+                          return `<h3 class="font-heading text-xl font-semibold text-foreground mt-12 mb-4">${trimmed}</h3>`;
+                        }
+                        return `<p class="mb-6 text-base leading-7">${trimmed}</p>`;
+                      })
+                      .join('')
+                  }}
+                />
+              </div>
+              
+              {/* CTA */}
+              <div className="max-w-3xl mx-auto mt-16 p-8 bg-card rounded-sm border-2 border-primary text-center">
+                <h3 className="font-heading text-2xl font-semibold text-foreground mb-4">
+                  Need Legal Assistance?
+                </h3>
+                <p className="text-muted-foreground mb-6">
+                  If you're facing criminal charges, contact Mira Law for a free consultation.
+                </p>
+                <Link
+                  to="/#contact-form"
+                  className="inline-block px-8 py-3 bg-primary text-white font-medium rounded-sm hover:bg-primary/90 transition-colors"
+                >
+                  Book a Free Consultation
+                </Link>
+              </div>
             </div>
-          </div>
-        </section>
+          </section>
+        </article>
       </main>
 
       <Footer />

@@ -1,38 +1,42 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9
+        http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd">
   <url>
     <loc>https://miralaw.ca/</loc>
+    <lastmod>2024-12-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://miralaw.ca/blog</loc>
+    <lastmod>2024-12-14</lastmod>
     <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://miralaw.ca/blog/what-to-do-if-arrested</loc>
+    <lastmod>2024-12-01</lastmod>
+    <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://miralaw.ca/blog/understanding-your-rights-during-arrest</loc>
+    <loc>https://miralaw.ca/blog/understanding-bail-process</loc>
+    <lastmod>2024-11-15</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://miralaw.ca/blog/dui-charges-what-you-need-to-know</loc>
+    <loc>https://miralaw.ca/blog/impaired-driving-charges</loc>
+    <lastmod>2024-11-01</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://miralaw.ca/blog/bail-hearing-process-explained</loc>
+    <loc>https://miralaw.ca/blog/criminal-record-employment</loc>
+    <lastmod>2024-10-20</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://miralaw.ca/blog/drug-possession-charges-ontario</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://miralaw.ca/blog/assault-charges-defence-strategies</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
 </urlset>
