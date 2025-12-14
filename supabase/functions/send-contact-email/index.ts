@@ -34,8 +34,9 @@ const handler = async (req: Request): Promise<Response> => {
         Authorization: `Bearer ${RESEND_API_KEY}`,
       },
       body: JSON.stringify({
-        from: "Mira Law <noreply@miralaw.ca>",
+        from: "Mira Law <mira@miralaw.ca>",
         to: ["mira@miralaw.ca"],
+        reply_to: email,
         subject: `New Consultation Request: ${name}`,
         html: `
           <h2>New Consultation Request</h2>
@@ -65,7 +66,7 @@ const handler = async (req: Request): Promise<Response> => {
         Authorization: `Bearer ${RESEND_API_KEY}`,
       },
       body: JSON.stringify({
-        from: "Mira Law <noreply@miralaw.ca>",
+        from: "Mira Law <mira@miralaw.ca>",
         to: [email],
         subject: "We've Received Your Inquiry - Mira Law",
         html: `
