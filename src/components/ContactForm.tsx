@@ -1,6 +1,7 @@
 import { useState } from 'react';
 import { Phone, Mail, MapPin, Send, Loader2 } from 'lucide-react';
 import { useToast } from '@/hooks/use-toast';
+import { supabase } from '@/integrations/supabase/client';
 
 const ContactForm = () => {
   const { toast } = useToast();
@@ -17,22 +18,21 @@ const ContactForm = () => {
     setIsSubmitting(true);
 
     try {
-      const response = await fetch('https://api.web3forms.com/submit', {
-        method: 'POST',
-        headers: {
-          'Content-Type': 'application/json',
-        },
-        body: JSON.stringify({
-          access_key: '494f6cab-977c-4c88-952f-aa29febdf668',
-          subject: `Consultation Request: ${formData.name}`,
-          from_name: formData.name,
+      const { data, error } = await supabase.functions.invoke('send-contact-email', {
+        body: {
+          name: formData.name,
           email: formData.email,
           phone: formData.phone,
-          message: formData.details || 'No additional details provided.',
-        }),
+          details: formData.details,
+        },
       });
 
-      const result = await response.json();
+      if (error) {
+        console.error('Edge function error:', error);
+        throw new Error('Submission failed');
+      }
+
+      const result = data;
 
       if (result.success) {
         toast({
