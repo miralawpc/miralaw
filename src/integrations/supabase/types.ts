@@ -14,6 +14,36 @@ export type Database = {
   }
   public: {
     Tables: {
+      contact_submissions: {
+        Row: {
+          created_at: string
+          details: string | null
+          email: string
+          email_sent: boolean | null
+          id: string
+          name: string
+          phone: string
+        }
+        Insert: {
+          created_at?: string
+          details?: string | null
+          email: string
+          email_sent?: boolean | null
+          id?: string
+          name: string
+          phone: string
+        }
+        Update: {
+          created_at?: string
+          details?: string | null
+          email?: string
+          email_sent?: boolean | null
+          id?: string
+          name?: string
+          phone?: string
+        }
+        Relationships: []
+      }
       sitemap_routes: {
         Row: {
           changefreq: string
