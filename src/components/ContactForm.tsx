@@ -36,8 +36,9 @@ const ContactForm = () => {
 
       if (result.success) {
         toast({
-          title: "Request Submitted!",
-          description: "Thank you for contacting us. We'll get back to you soon.",
+          title: "Thank You for Submitting the Form",
+          description: "We will get back to you as soon as possible. If the matter is urgent, please call us at 437-973-4680.",
+          duration: 10000,
         });
         setFormData({ name: '', phone: '', email: '', details: '' });
       } else {

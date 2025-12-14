@@ -47,14 +47,13 @@ const handler = async (req: Request): Promise<Response> => {
 
     if (dbError) {
       console.error("Failed to save submission to database:", dbError);
-      // Continue anyway - we still want to try sending emails
     } else {
       console.log("Submission saved to database with ID:", submissionData?.id);
     }
 
     let emailSent = false;
 
-    // STEP 2: Try to send notification email to Mira
+    // STEP 2: Send notification email to Mira
     try {
       const notificationRes = await fetch("https://api.resend.com/emails", {
         method: "POST",
@@ -90,59 +89,7 @@ const handler = async (req: Request): Promise<Response> => {
       console.error("Error sending notification email:", emailError);
     }
 
-    // STEP 3: Try to send confirmation email to the client
-    try {
-      const confirmationRes = await fetch("https://api.resend.com/emails", {
-        method: "POST",
-        headers: {
-          "Content-Type": "application/json",
-          Authorization: `Bearer ${RESEND_API_KEY}`,
-        },
-        body: JSON.stringify({
-          from: "Mira Law <mira@miralaw.ca>",
-          to: [email],
-          subject: "We've Received Your Inquiry - Mira Law",
-          html: `
-            <div style="font-family: Georgia, serif; max-width: 600px; margin: 0 auto; padding: 20px;">
-              <h1 style="color: #C5A059; font-size: 24px;">Thank You for Contacting Mira Law</h1>
-              <p style="color: #333; font-size: 16px; line-height: 1.6;">Dear ${name},</p>
-              <p style="color: #333; font-size: 16px; line-height: 1.6;">
-                Thank you for reaching out to Mira Law. We have received your inquiry and will review your information promptly.
-              </p>
-              <p style="color: #333; font-size: 16px; line-height: 1.6;">
-                A member of our team will contact you within 24 hours to discuss your matter in confidence.
-              </p>
-              <p style="color: #333; font-size: 16px; line-height: 1.6;">
-                If your matter is urgent, please call us directly at <a href="tel:+14379734680" style="color: #C5A059;">437-973-4680</a>. We are available 24 hours.
-              </p>
-              <hr style="border: none; border-top: 1px solid #C5A059; margin: 30px 0;" />
-              <p style="color: #666; font-size: 14px;">
-                <strong>Mira Law</strong><br />
-                Criminal Defence<br />
-                130 Queens Quay, Suite 922<br />
-                Toronto, ON M5A 4J9<br />
-                <a href="tel:+14379734680" style="color: #C5A059;">437-973-4680</a><br />
-                <a href="mailto:mira@miralaw.ca" style="color: #C5A059;">mira@miralaw.ca</a>
-              </p>
-              <p style="color: #999; font-size: 12px; margin-top: 20px;">
-                This email and any attachments are confidential and may be protected by solicitor-client privilege.
-              </p>
-            </div>
-          `,
-        }),
-      });
-
-      if (confirmationRes.ok) {
-        console.log("Confirmation email sent successfully");
-      } else {
-        const errorData = await confirmationRes.text();
-        console.error("Failed to send confirmation email:", errorData);
-      }
-    } catch (emailError) {
-      console.error("Error sending confirmation email:", emailError);
-    }
-
-    // STEP 4: Update database to mark email as sent (if it was)
+    // STEP 3: Update database to mark email as sent (if it was)
     if (emailSent && submissionData?.id) {
       await supabase
         .from("contact_submissions")
