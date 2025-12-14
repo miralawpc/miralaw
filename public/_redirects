@@ -1,0 +1,7 @@
+# Redirect www to non-www
+https://www.miralaw.ca/* https://miralaw.ca/:splat 301!
+http://www.miralaw.ca/* https://miralaw.ca/:splat 301!
+http://miralaw.ca/* https://miralaw.ca/:splat 301!
+
+# SPA fallback - must be last
+/*    /index.html   200

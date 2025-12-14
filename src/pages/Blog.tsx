@@ -2,6 +2,7 @@ import { Link } from 'react-router-dom';
 import { Calendar, ArrowRight } from 'lucide-react';
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
+import SEOHead from '@/components/SEOHead';
 
 export interface BlogPost {
   slug: string;
@@ -47,9 +48,46 @@ export const blogPosts: BlogPost[] = [
   }
 ];
 
+// Generate JSON-LD for blog listing
+const blogListingSchema = {
+  "@context": "https://schema.org",
+  "@type": "Blog",
+  "name": "Mira Law Legal Insights",
+  "description": "Expert articles on criminal law, your rights, and the legal process in Ontario from Mira Law.",
+  "url": "https://miralaw.ca/blog",
+  "publisher": {
+    "@type": "LegalService",
+    "name": "Mira Law",
+    "url": "https://miralaw.ca"
+  },
+  "blogPost": blogPosts.map(post => ({
+    "@type": "BlogPosting",
+    "headline": post.title,
+    "description": post.excerpt,
+    "datePublished": post.date,
+    "url": `https://miralaw.ca/blog/${post.slug}`,
+    "author": {
+      "@type": "Person",
+      "name": "Mira Bhandari"
+    }
+  }))
+};
+
 const Blog = () => {
   return (
     <div className="min-h-screen bg-background">
+      <SEOHead
+        title="Criminal Law Blog | Legal Insights & Your Rights"
+        description="Stay informed with expert articles on criminal law, your Charter rights, bail hearings, DUI defence, and the legal process in Ontario. Written by Toronto criminal defence lawyer Mira Bhandari."
+        canonical="https://miralaw.ca/blog"
+      />
+      
+      {/* JSON-LD Schema */}
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(blogListingSchema) }}
+      />
+      
       <Header />
       
       <main className="pt-40 md:pt-48">
@@ -61,10 +99,10 @@ const Blog = () => {
                 Legal Insights
               </p>
               <h1 className="font-heading text-4xl sm:text-5xl lg:text-6xl font-semibold text-foreground mb-6">
-                Blog
+                Criminal Law Blog
               </h1>
               <p className="text-lg text-muted-foreground leading-relaxed">
-                Stay informed with articles on criminal law, your rights, and the legal process in Ontario.
+                Stay informed with expert articles on criminal law, your rights, and the legal process in Ontario.
               </p>
             </div>
           </div>
@@ -113,6 +151,7 @@ const Blog = () => {
                     <Link 
                       to={`/blog/${post.slug}`}
                       className="flex items-center gap-1 text-sm font-medium text-primary hover:gap-2 transition-all"
+                      aria-label={`Read more about ${post.title}`}
                     >
                       Read More
                       <ArrowRight className="w-4 h-4" />
