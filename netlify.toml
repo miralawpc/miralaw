@@ -2,9 +2,15 @@
   publish = "dist"
   command = "npm run build"
 
-# Redirect sitemap.xml to dynamic edge function
+# Redirect sitemap paths to dynamic edge function
 [[redirects]]
   from = "/sitemap.xml"
+  to = "https://pcsjjzwgsbrurvszkvjm.supabase.co/functions/v1/sitemap"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "/sitemap"
   to = "https://pcsjjzwgsbrurvszkvjm.supabase.co/functions/v1/sitemap"
   status = 200
   force = true
