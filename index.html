@@ -126,61 +126,125 @@
 
   <body>
     <div id="root">
-      <!-- Static SEO content for crawlers without JavaScript -->
-      <header style="background:#2a2723;padding:20px;text-align:center;">
-        <div style="display:flex;align-items:center;justify-content:center;gap:12px;flex-wrap:wrap;">
-          <img src="/assets/mira-logo-BUuHpSCp.png" alt="Mira Law logo - Criminal Defence Lawyer in Toronto" style="height:40px;" />
-          <span style="color:#C5A059;font-size:24px;font-weight:bold;text-decoration:none;">Mira Law</span>
+      <!-- Static SEO content for crawlers - matches React render exactly -->
+      
+      <!-- Header with top bar and navigation -->
+      <header style="background:#2a2723;">
+        <!-- Top Bar -->
+        <div style="display:flex;align-items:center;justify-content:space-between;padding:8px 20px;border-bottom:1px solid #3a3633;">
+          <span style="color:#9a9a9a;font-size:14px;">📍 130 Queens Quay, Suite 922, Toronto, ON</span>
+          <div style="display:flex;align-items:center;gap:20px;">
+            <a href="tel:+14379734680" style="color:#fafafa;font-size:14px;text-decoration:none;">📞 437-973-4680</a>
+            <a href="https://miralaw.ca/#contact-form" style="background:#C5A059;color:#141414;padding:10px 20px;text-decoration:none;font-weight:bold;border-radius:2px;">Book a Free Consultation</a>
+          </div>
         </div>
-        <nav style="margin-top:10px;">
-          <a href="/#practice-areas" style="color:#fafafa;margin:0 15px;text-decoration:none;">Practice Areas</a>
-          <a href="/#about-firm" style="color:#fafafa;margin:0 15px;text-decoration:none;">About</a>
-          <a href="/blog" style="color:#fafafa;margin:0 15px;text-decoration:none;">Blog</a>
-          <a href="/#contact-form" style="color:#fafafa;margin:0 15px;text-decoration:none;">Contact</a>
-        </nav>
+        <!-- Main Nav -->
+        <div style="display:flex;align-items:center;justify-content:space-between;padding:20px;">
+          <a href="https://miralaw.ca/" style="display:flex;align-items:center;">
+            <img src="https://miralaw.ca/assets/mira-logo-BUuHpSCp.png" alt="Mira Law" style="height:80px;" />
+          </a>
+          <nav style="display:flex;gap:30px;">
+            <a href="https://miralaw.ca/#practice-areas" style="color:#e5e5e5;text-decoration:none;font-weight:bold;">Practice Areas</a>
+            <a href="https://miralaw.ca/#about-firm" style="color:#e5e5e5;text-decoration:none;font-weight:bold;">About Our Firm</a>
+            <a href="https://miralaw.ca/#faq-section" style="color:#e5e5e5;text-decoration:none;font-weight:bold;">Our Approach</a>
+            <a href="https://miralaw.ca/blog" style="color:#e5e5e5;text-decoration:none;font-weight:bold;">Blog</a>
+          </nav>
+          <a href="https://miralaw.ca/#contact-form" style="background:#f5f5f5;color:#2a2723;padding:12px 24px;text-decoration:none;font-weight:bold;border-radius:2px;">Get Help Now</a>
+        </div>
       </header>
       
-      <main style="background:#141414;color:#fafafa;padding:60px 20px;text-align:center;">
-        <h1 style="font-size:48px;color:#fafafa;margin-bottom:20px;">Elite Criminal Defence in Toronto.</h1>
-        <p style="font-size:18px;max-width:700px;margin:0 auto 30px;">Strong representation for high-stakes cases. When everything is on the line, you need an advocate who will fight relentlessly. Serving all of Ontario.</p>
-        <p style="color:#C5A059;font-size:20px;margin-bottom:30px;">⏰ 24 Hour Availability</p>
-        <a href="tel:+14379734680" style="background:#C5A059;color:#141414;padding:15px 30px;text-decoration:none;font-weight:bold;border-radius:4px;display:inline-block;margin-bottom:30px;">Call 437-973-4680</a>
-        <div style="margin-top:20px;display:flex;justify-content:center;">
-          <img src="/lovable-uploads/aa84bd8f-0f27-4e5b-8a2a-300fb385a2da.jpg" alt="Portrait of criminal defence lawyer Mira Bhandari" style="max-width:320px;width:100%;height:auto;border-radius:4px;border:1px solid #333;" />
+      <!-- Hero Section -->
+      <main style="background:#141414;color:#fafafa;padding:80px 20px;">
+        <div style="max-width:1200px;margin:0 auto;display:flex;flex-wrap:wrap;gap:40px;align-items:center;">
+          <!-- Left Content -->
+          <div style="flex:1;min-width:300px;">
+            <div style="display:inline-flex;align-items:center;gap:8px;padding:8px 16px;border:2px solid #C5A059;margin-bottom:20px;">
+              <span style="color:#C5A059;font-size:14px;text-transform:uppercase;letter-spacing:1px;">🛡️ Defending Your Future</span>
+            </div>
+            <h1 style="font-size:48px;line-height:1.15;margin-bottom:20px;">Elite Criminal Defence <span style="color:#C5A059;">in Toronto.</span></h1>
+            <p style="font-size:18px;color:#a0a0a0;margin-bottom:16px;">Strong representation for high-stakes cases. When everything is on the line, you need an advocate who will fight relentlessly.</p>
+            <p style="font-size:20px;color:#C5A059;font-weight:600;margin-bottom:12px;">Serving all of Ontario.</p>
+            <p style="font-size:16px;font-weight:bold;margin-bottom:30px;">⏰ 24 Hour Availability</p>
+            <div style="display:flex;gap:16px;flex-wrap:wrap;">
+              <a href="https://miralaw.ca/#contact-form" style="background:#C5A059;color:#141414;padding:16px 32px;text-decoration:none;font-weight:bold;border-radius:2px;">Book a Free Consultation →</a>
+              <a href="https://miralaw.ca/#practice-areas" style="border:2px solid #fafafa;color:#fafafa;padding:16px 32px;text-decoration:none;font-weight:bold;border-radius:2px;">Practice Areas</a>
+            </div>
+          </div>
+          <!-- Right Content - Image -->
+          <div style="flex:1;min-width:300px;text-align:center;">
+            <div style="position:relative;display:inline-block;">
+              <img src="https://miralaw.ca/lovable-uploads/aa84bd8f-0f27-4e5b-8a2a-300fb385a2da.jpg" alt="Mira Bhandari, Lead Counsel at Mira Law" style="max-width:400px;width:100%;border-radius:4px;" />
+              <div style="background:#1a1a1a;padding:16px;text-align:left;">
+                <p style="font-size:20px;font-weight:500;margin:0;">Mira Bhandari</p>
+                <p style="font-size:14px;color:#a0a0a0;text-transform:uppercase;letter-spacing:1px;margin:4px 0 0;">Lead Counsel</p>
+              </div>
+            </div>
+          </div>
         </div>
         
-        <section style="margin-top:60px;">
-          <h2 style="color:#C5A059;font-size:32px;margin-bottom:30px;">Practice Areas</h2>
-          <ul style="list-style:none;padding:0;max-width:600px;margin:0 auto;text-align:left;">
-            <li style="padding:10px 0;border-bottom:1px solid #333;">DUI / Impaired Driving</li>
-            <li style="padding:10px 0;border-bottom:1px solid #333;">Assault Charges</li>
-            <li style="padding:10px 0;border-bottom:1px solid #333;">Drug Offences</li>
-            <li style="padding:10px 0;border-bottom:1px solid #333;">Bail Hearings</li>
-            <li style="padding:10px 0;border-bottom:1px solid #333;">Domestic Charges</li>
-            <li style="padding:10px 0;border-bottom:1px solid #333;">Fraud & Theft</li>
-            <li style="padding:10px 0;border-bottom:1px solid #333;">Sexual Offences</li>
-            <li style="padding:10px 0;">Youth Charges</li>
-          </ul>
+        <!-- Practice Areas Section -->
+        <section id="practice-areas" style="margin-top:80px;text-align:center;">
+          <p style="color:#C5A059;font-size:14px;text-transform:uppercase;letter-spacing:2px;margin-bottom:16px;">Areas of Expertise</p>
+          <h2 style="font-size:36px;margin-bottom:40px;">Practice Areas</h2>
+          <div style="display:flex;flex-wrap:wrap;justify-content:center;gap:20px;max-width:1000px;margin:0 auto;">
+            <div style="background:#1a1a1a;padding:24px;border-radius:4px;min-width:200px;"><strong>DUI / Impaired Driving</strong></div>
+            <div style="background:#1a1a1a;padding:24px;border-radius:4px;min-width:200px;"><strong>Assault Charges</strong></div>
+            <div style="background:#1a1a1a;padding:24px;border-radius:4px;min-width:200px;"><strong>Drug Offences</strong></div>
+            <div style="background:#1a1a1a;padding:24px;border-radius:4px;min-width:200px;"><strong>Bail Hearings</strong></div>
+            <div style="background:#1a1a1a;padding:24px;border-radius:4px;min-width:200px;"><strong>Domestic Charges</strong></div>
+            <div style="background:#1a1a1a;padding:24px;border-radius:4px;min-width:200px;"><strong>Fraud & Theft</strong></div>
+            <div style="background:#1a1a1a;padding:24px;border-radius:4px;min-width:200px;"><strong>Sexual Offences</strong></div>
+            <div style="background:#1a1a1a;padding:24px;border-radius:4px;min-width:200px;"><strong>Youth Charges</strong></div>
+          </div>
         </section>
         
-        <section style="margin-top:60px;">
-          <h2 style="color:#C5A059;font-size:32px;margin-bottom:20px;">About Mira Bhandari</h2>
-          <p style="max-width:700px;margin:0 auto;">Mira Bhandari is the Lead Counsel at Mira Law. She articled at a top criminal defence firm in downtown Toronto, developing her expertise in complex criminal matters. With a lifelong passion for criminal defence work, Mira provides dedicated, personalized representation to every client.</p>
+        <!-- About Section -->
+        <section id="about-firm" style="margin-top:80px;text-align:center;">
+          <p style="color:#C5A059;font-size:14px;text-transform:uppercase;letter-spacing:2px;margin-bottom:16px;">About Our Firm</p>
+          <h2 style="font-size:36px;margin-bottom:20px;">Protect Your Legacy. <span style="color:#C5A059;">Defend Your Rights.</span></h2>
+          <p style="max-width:700px;margin:0 auto 20px;color:#a0a0a0;">Criminal allegations threaten more than just your liberty—they jeopardize your career, your family, and your standing in the community.</p>
+          <p style="max-width:700px;margin:0 auto;">However, <strong>an arrest is not a conviction</strong>. We stand between you and the power of the state. Expert advocacy to secure your future.</p>
         </section>
         
-        <section style="margin-top:60px;">
-          <h2 style="color:#C5A059;font-size:32px;margin-bottom:20px;">Contact Us</h2>
-          <p>📍 130 Queens Quay, Suite 922, Toronto, ON</p>
-          <p>📞 <a href="tel:+14379734680" style="color:#C5A059;">437-973-4680</a></p>
-          <p>✉️ <a href="mailto:mira@miralaw.ca" style="color:#C5A059;">mira@miralaw.ca</a></p>
-          <p>🔗 <a href="https://www.linkedin.com/in/mridulbhandari/" style="color:#C5A059;" rel="noopener noreferrer">LinkedIn Profile</a></p>
+        <!-- FAQ / Our Approach Section -->
+        <section id="faq-section" style="margin-top:80px;text-align:center;">
+          <p style="color:#C5A059;font-size:14px;text-transform:uppercase;letter-spacing:2px;margin-bottom:16px;">Our Approach</p>
+          <h2 style="font-size:36px;margin-bottom:20px;">How We Work</h2>
+          <p style="max-width:700px;margin:0 auto;color:#a0a0a0;">We provide personalized, strategic defence tailored to your unique situation. Every case receives meticulous attention and aggressive advocacy.</p>
+        </section>
+        
+        <!-- Contact Section -->
+        <section id="contact-form" style="margin-top:80px;text-align:center;">
+          <p style="color:#C5A059;font-size:14px;text-transform:uppercase;letter-spacing:2px;margin-bottom:16px;">Get in Touch</p>
+          <h2 style="font-size:36px;margin-bottom:30px;">Secure Your Defence Strategy.</h2>
+          <div style="max-width:600px;margin:0 auto;text-align:left;">
+            <p style="margin-bottom:16px;">📞 <a href="tel:+14379734680" style="color:#C5A059;text-decoration:none;">437-973-4680</a></p>
+            <p style="margin-bottom:16px;">✉️ <a href="mailto:mira@miralaw.ca" style="color:#C5A059;text-decoration:none;">mira@miralaw.ca</a></p>
+            <p>📍 130 Queens Quay, Suite 922, Toronto, ON M5A 4J9</p>
+          </div>
         </section>
       </main>
       
-      <footer style="background:#2a2723;color:#fafafa;padding:30px;text-align:center;">
-        <p>© 2024 Mira Law. All rights reserved.</p>
-        <p style="margin-top:10px;">Criminal Defence Lawyer Toronto | Serving All of Ontario</p>
+      <!-- Footer -->
+      <footer style="background:#2a2723;color:#fafafa;padding:40px 20px;">
+        <div style="max-width:1200px;margin:0 auto;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:20px;">
+          <div>
+            <img src="https://miralaw.ca/assets/mira-logo-BUuHpSCp.png" alt="Mira Law" style="height:40px;filter:brightness(0) invert(1);" />
+            <p style="font-size:14px;color:#a0a0a0;margin-top:10px;">© 2024 Mira Law. All rights reserved.</p>
+          </div>
+          <div style="text-align:center;">
+            <p style="font-size:14px;color:#a0a0a0;">130 Queens Quay, Suite 922<br/>Toronto, ON M5A 4J9</p>
+          </div>
+          <div style="display:flex;gap:16px;align-items:center;">
+            <a href="https://www.linkedin.com/in/mridulbhandari/" target="_blank" rel="noopener noreferrer" style="color:#fafafa;border:1px solid #3a3633;padding:10px;border-radius:2px;" aria-label="LinkedIn">🔗 LinkedIn</a>
+          </div>
+        </div>
       </footer>
+      
+      <!-- Mobile Call Bar -->
+      <div style="position:fixed;bottom:0;left:0;right:0;background:#C5A059;padding:16px;text-align:center;">
+        <a href="tel:+14379734680" style="color:#141414;font-weight:bold;text-decoration:none;">📞 Call Now: 437-973-4680</a>
+      </div>
     </div>
     <script type="module" src="/src/main.tsx"></script>
     
