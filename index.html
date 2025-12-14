@@ -125,7 +125,66 @@
   </head>
 
   <body>
-    <div id="root"></div>
+    <div id="root">
+      <!-- Static SEO content for crawlers without JavaScript -->
+      <header style="background:#2a2723;padding:20px;text-align:center;">
+        <a href="https://miralaw.ca/" style="color:#C5A059;font-size:24px;font-weight:bold;text-decoration:none;">Mira Law</a>
+        <nav style="margin-top:10px;">
+          <a href="https://miralaw.ca/#practice-areas" style="color:#fafafa;margin:0 15px;text-decoration:none;">Practice Areas</a>
+          <a href="https://miralaw.ca/#about-firm" style="color:#fafafa;margin:0 15px;text-decoration:none;">About</a>
+          <a href="https://miralaw.ca/blog" style="color:#fafafa;margin:0 15px;text-decoration:none;">Blog</a>
+          <a href="https://miralaw.ca/#contact-form" style="color:#fafafa;margin:0 15px;text-decoration:none;">Contact</a>
+        </nav>
+      </header>
+      
+      <main style="background:#141414;color:#fafafa;padding:60px 20px;text-align:center;">
+        <h1 style="font-size:48px;color:#fafafa;margin-bottom:20px;">Elite Criminal Defence in Toronto.</h1>
+        <p style="font-size:18px;max-width:700px;margin:0 auto 30px;">Strong representation for high-stakes cases. When everything is on the line, you need an advocate who will fight relentlessly. Serving all of Ontario.</p>
+        <p style="color:#C5A059;font-size:20px;margin-bottom:30px;">⏰ 24 Hour Availability</p>
+        <a href="tel:+14379734680" style="background:#C5A059;color:#141414;padding:15px 30px;text-decoration:none;font-weight:bold;border-radius:4px;">Call 437-973-4680</a>
+        
+        <section style="margin-top:60px;">
+          <h2 style="color:#C5A059;font-size:32px;margin-bottom:30px;">Practice Areas</h2>
+          <ul style="list-style:none;padding:0;max-width:600px;margin:0 auto;text-align:left;">
+            <li style="padding:10px 0;border-bottom:1px solid #333;">DUI / Impaired Driving</li>
+            <li style="padding:10px 0;border-bottom:1px solid #333;">Assault Charges</li>
+            <li style="padding:10px 0;border-bottom:1px solid #333;">Drug Offences</li>
+            <li style="padding:10px 0;border-bottom:1px solid #333;">Bail Hearings</li>
+            <li style="padding:10px 0;border-bottom:1px solid #333;">Domestic Charges</li>
+            <li style="padding:10px 0;border-bottom:1px solid #333;">Fraud & Theft</li>
+            <li style="padding:10px 0;border-bottom:1px solid #333;">Sexual Offences</li>
+            <li style="padding:10px 0;">Youth Charges</li>
+          </ul>
+        </section>
+        
+        <section style="margin-top:60px;">
+          <h2 style="color:#C5A059;font-size:32px;margin-bottom:20px;">About Mira Bhandari</h2>
+          <p style="max-width:700px;margin:0 auto;">Mira Bhandari is the Lead Counsel at Mira Law. She articled at a top criminal defence firm in downtown Toronto, developing her expertise in complex criminal matters. With a lifelong passion for criminal defence work, Mira provides dedicated, personalized representation to every client.</p>
+        </section>
+        
+        <section style="margin-top:60px;">
+          <h2 style="color:#C5A059;font-size:32px;margin-bottom:20px;">Contact Us</h2>
+          <p>📍 130 Queens Quay, Suite 922, Toronto, ON</p>
+          <p>📞 <a href="tel:+14379734680" style="color:#C5A059;">437-973-4680</a></p>
+          <p>✉️ <a href="mailto:mira@miralaw.ca" style="color:#C5A059;">mira@miralaw.ca</a></p>
+        </section>
+      </main>
+      
+      <footer style="background:#2a2723;color:#fafafa;padding:30px;text-align:center;">
+        <p>© 2024 Mira Law. All rights reserved.</p>
+        <p style="margin-top:10px;">Criminal Defence Lawyer Toronto | Serving All of Ontario</p>
+      </footer>
+    </div>
     <script type="module" src="/src/main.tsx"></script>
+    
+    <noscript>
+      <style>
+        #root > header, #root > main, #root > footer { display: block !important; }
+      </style>
+      <p style="text-align:center;padding:20px;background:#C5A059;color:#141414;">
+        Please enable JavaScript to use the full features of Mira Law website. 
+        Call us at <a href="tel:+14379734680">437-973-4680</a> for immediate assistance.
+      </p>
+    </noscript>
   </body>
 </html>
