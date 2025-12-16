@@ -1,7 +1,8 @@
 import { serve } from "https://deno.land/std@0.190.0/http/server.ts";
+import { Resend } from "https://esm.sh/resend@2.0.0";
 import { createClient } from "https://esm.sh/@supabase/supabase-js@2";
 
-const RESEND_API_KEY = Deno.env.get("RESEND_API_KEY");
+const resend = new Resend(Deno.env.get("RESEND_API_KEY"));
 const SUPABASE_URL = Deno.env.get("SUPABASE_URL");
 const SUPABASE_SERVICE_ROLE_KEY = Deno.env.get("SUPABASE_SERVICE_ROLE_KEY");
 
@@ -55,35 +56,27 @@ const handler = async (req: Request): Promise<Response> => {
 
     // STEP 2: Send notification email to Mira
     try {
-      const notificationRes = await fetch("https://api.resend.com/emails", {
-        method: "POST",
-        headers: {
-          "Content-Type": "application/json",
-          Authorization: `Bearer ${RESEND_API_KEY}`,
-        },
-        body: JSON.stringify({
-          from: "Mira Law <mira@miralaw.ca>",
-          to: ["mira@miralaw.ca", "mridul2712@icloud.com"],
-          reply_to: email,
-          subject: `New Consultation Request: ${name}`,
-          html: `
-            <h2>New Consultation Request</h2>
-            <p><strong>Name:</strong> ${name}</p>
-            <p><strong>Email:</strong> ${email}</p>
-            <p><strong>Phone:</strong> ${phone}</p>
-            <p><strong>Details:</strong> ${details || 'No additional details provided.'}</p>
-            <hr />
-            <p><em>This message was sent from the Mira Law website contact form.</em></p>
-          `,
-        }),
+      const notificationResult = await resend.emails.send({
+        from: "Mira Law <mira@miralaw.ca>",
+        to: ["mira@miralaw.ca", "mridul2712@icloud.com"],
+        reply_to: email,
+        subject: `New Consultation Request: ${name}`,
+        html: `
+          <h2>New Consultation Request</h2>
+          <p><strong>Name:</strong> ${name}</p>
+          <p><strong>Email:</strong> ${email}</p>
+          <p><strong>Phone:</strong> ${phone}</p>
+          <p><strong>Details:</strong> ${details || 'No additional details provided.'}</p>
+          <hr />
+          <p><em>This message was sent from the Mira Law website contact form.</em></p>
+        `,
       });
 
-      if (notificationRes.ok) {
-        console.log("Notification email sent successfully");
-        emailSent = true;
+      if (notificationResult.error) {
+        console.error("Failed to send notification email:", notificationResult.error);
       } else {
-        const errorData = await notificationRes.text();
-        console.error("Failed to send notification email:", errorData);
+        console.log("Notification email sent successfully:", notificationResult.data);
+        emailSent = true;
       }
     } catch (emailError) {
       console.error("Error sending notification email:", emailError);
@@ -91,34 +84,26 @@ const handler = async (req: Request): Promise<Response> => {
 
     // STEP 3: Send confirmation email to the client
     try {
-      const confirmationRes = await fetch("https://api.resend.com/emails", {
-        method: "POST",
-        headers: {
-          "Content-Type": "application/json",
-          Authorization: `Bearer ${RESEND_API_KEY}`,
-        },
-        body: JSON.stringify({
-          from: "Mira Law <mira@miralaw.ca>",
-          to: [email],
-          subject: "Thank You for Contacting Mira Law",
-          html: `
-            <h2>Thank You, ${name}</h2>
-            <p>We have received your consultation request and will get back to you as soon as possible.</p>
-            <p>If your matter is urgent, please call us directly at <strong>437-973-4680</strong> — we are available 24 hours a day.</p>
-            <hr />
-            <p><strong>Mira Law Professional Corporation</strong></p>
-            <p>Criminal Defence</p>
-            <p>Phone: 437-973-4680</p>
-            <p>Email: mira@miralaw.ca</p>
-          `,
-        }),
+      const confirmationResult = await resend.emails.send({
+        from: "Mira Law <mira@miralaw.ca>",
+        to: [email],
+        subject: "Thank You for Contacting Mira Law",
+        html: `
+          <h2>Thank You, ${name}</h2>
+          <p>We have received your consultation request and will get back to you as soon as possible.</p>
+          <p>If your matter is urgent, please call us directly at <strong>437-973-4680</strong> — we are available 24 hours a day.</p>
+          <hr />
+          <p><strong>Mira Law Professional Corporation</strong></p>
+          <p>Criminal Defence</p>
+          <p>Phone: 437-973-4680</p>
+          <p>Email: mira@miralaw.ca</p>
+        `,
       });
 
-      if (confirmationRes.ok) {
-        console.log("Confirmation email sent to client successfully");
+      if (confirmationResult.error) {
+        console.error("Failed to send confirmation email:", confirmationResult.error);
       } else {
-        const errorData = await confirmationRes.text();
-        console.error("Failed to send confirmation email:", errorData);
+        console.log("Confirmation email sent to client successfully:", confirmationResult.data);
       }
     } catch (emailError) {
       console.error("Error sending confirmation email:", emailError);
