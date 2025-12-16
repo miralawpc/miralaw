@@ -89,7 +89,42 @@ const handler = async (req: Request): Promise<Response> => {
       console.error("Error sending notification email:", emailError);
     }
 
-    // STEP 3: Update database to mark email as sent (if it was)
+    // STEP 3: Send confirmation email to the client
+    try {
+      const confirmationRes = await fetch("https://api.resend.com/emails", {
+        method: "POST",
+        headers: {
+          "Content-Type": "application/json",
+          Authorization: `Bearer ${RESEND_API_KEY}`,
+        },
+        body: JSON.stringify({
+          from: "Mira Law <mira@miralaw.ca>",
+          to: [email],
+          subject: "Thank You for Contacting Mira Law",
+          html: `
+            <h2>Thank You, ${name}</h2>
+            <p>We have received your consultation request and will get back to you as soon as possible.</p>
+            <p>If your matter is urgent, please call us directly at <strong>437-973-4680</strong> — we are available 24 hours a day.</p>
+            <hr />
+            <p><strong>Mira Law Professional Corporation</strong></p>
+            <p>Criminal Defence</p>
+            <p>Phone: 437-973-4680</p>
+            <p>Email: mira@miralaw.ca</p>
+          `,
+        }),
+      });
+
+      if (confirmationRes.ok) {
+        console.log("Confirmation email sent to client successfully");
+      } else {
+        const errorData = await confirmationRes.text();
+        console.error("Failed to send confirmation email:", errorData);
+      }
+    } catch (emailError) {
+      console.error("Error sending confirmation email:", emailError);
+    }
+
+    // STEP 4: Update database to mark email as sent (if it was)
     if (emailSent && submissionData?.id) {
       await supabase
         .from("contact_submissions")
